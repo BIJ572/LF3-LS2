@@ -71,3 +71,7 @@ button.k:disabled { opacity:.45; cursor:default; }
 [hidden] { display:none !important; }
 .kprim input, .zuord select { transform:scale(1.45); }
 .kprim td.k label { padding:.5rem .2rem; }
+.uhr { position:sticky; top:2.9rem; z-index:4; background:var(--gelb-hell); border:1px solid #c79a00; border-radius:8px; padding:.4rem .8rem; margin-bottom:.8rem; font-weight:700; text-align:center; }
+.uhr.knapp { background:var(--rot-hell); border-color:var(--rot); }
+.ergebnis { border:2px solid var(--blau); }
+.gross-zahl { font-size:1.25rem; font-weight:700; margin:.3rem 0; }

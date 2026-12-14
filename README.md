@@ -4,6 +4,7 @@
 
 ## Aufbau
 - `index.html`, `css/`, `js/app.js`: Seite, Aufgabenanzeige, Selbstkontrolle
+- Probeklausur (`#/probeklausur`, in `js/app.js`): 20 Aufgaben, ca. 45 Minuten, zufällig gezogen aus den geprüften Aufgaben (12 Single Choice, 4 Multiple Choice, 1 Zuordnen) plus 3 Rechenaufgaben aus dem Rechentrainer; Punkte wie in der Klausur, Note nach IHK-Schlüssel
 - `js/trainer.js`: Rechentrainer mit Zufallszahlen (rechnet in Cent)
 - `daten/stundeN.json`: Aufgaben je Stunde, erzeugt mit `werkzeuge/daten_stundeN.py` (Rechenergebnisse werden dort berechnet, nicht getippt)
 - `pruefung/`: Prüfpaket und Prompt für die Prüfung durch Gemini vor jeder Veröffentlichung
