@@ -11,6 +11,9 @@ def auf(x):  # auf volle Euro aufrunden
 def n(x):
     return f"{x:,}".replace(",", ".")
 
+def rund(jk, ab):
+    return f"{f(jk)} : 12 = {f(jk/12)}" + (", glatt, nichts aufzurunden" if abs(jk/12-ab)<0.005 else f", aufgerundet {ab} €")
+
 def f(betrag):  # deutsche Schreibweise
     s = f"{betrag:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     return s + " €"
@@ -71,8 +74,8 @@ sc("S7-07", "klausur", "II",
 sc("S7-08", "grundlagen", "II",
    "Wie kündigt Herr Wagner seine Grundversorgung richtig?",
    ["mit einem Anruf beim Kundenservice",
-    "mündlich im Kundenbüro der Stadtwerke",
-    "mit einer E-Mail an die Stadtwerke",
+    "mündlich im Kundenbüro des Versorgers",
+    "mit einer E-Mail an den Grundversorger",
     "indem er keinen Abschlag mehr zahlt"], 2,
    "Die Kündigung muss in Textform erfolgen, also zum Beispiel per Brief oder E-Mail. Ein Anruf oder ein Gespräch reicht nicht.",
    "AB 24, Infotext, Absatz 1")
@@ -121,11 +124,11 @@ sc("S7-15", "klausur", "II",
    "Für eine Sperre müssen mindestens zwei Monatsabschläge und mindestens 100 € offen sein. Nur beim vierten Haushalt ist beides erfüllt. Beim ersten fehlt der zweite Abschlag, beim zweiten und dritten sind es weniger als 100 €.",
    "AB 23, Infotext, Absatz 4")
 sc("S7-16", "klausur", "III",
-   "Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie als Erstes tun?",
+   "Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie tun?",
    ["den Brief liegen lassen, bis eine Mahnung kommt",
-    "sich beim Versorger melden und nach Raten fragen",
+    "die Abrechnung prüfen und nach Raten fragen",
     "ab sofort keinen Abschlag mehr an den Versorger zahlen"], 1,
-   "Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, sich sofort zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.",
+   "Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, zuerst die Abrechnung zu prüfen (Zählernummer, Zählerstände, Zeitraum) und sich dann sofort beim Versorger zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.",
    "AB 23, Infotext, Absatz 4; AB 25, Fall 5")
 
 # ---------- Multiple Choice (Kprim) ----------
@@ -186,7 +189,7 @@ A.append(dict(id="S7-23", stufe="grundlagen", afb="I", format="zuordnen", punkte
              {"text": "Mindestlaufzeit von bis zu zwei Jahren möglich", "gruppe": 1},
              {"text": "Preiserhöhung per Brief mindestens sechs Wochen vorher", "gruppe": 0},
              {"text": "Preiserhöhung mindestens einen Monat vorher mitteilen", "gruppe": 1},
-             {"text": "kommt beim Einzug automatisch zustande", "gruppe": 0},
+             {"text": "kommt beim Einzug ohne eigenen Vertrag automatisch zustande", "gruppe": 0},
              {"text": "läuft nach der Mindestlaufzeit unbefristet weiter", "gruppe": 1}],
    erklaerung="Grundversorgung: entsteht automatisch, zwei Wochen Kündigungsfrist, Preiserhöhung sechs Wochen vorher per Brief. Sondervertrag: Mindestlaufzeit höchstens zwei Jahre, danach unbefristet (Verträge seit März 2022), Preiserhöhung mindestens einen Monat vorher.",
    fundstelle="AB 24, Infotext, Absatz 1 bis 3"))
@@ -208,7 +211,7 @@ rechnen("S7-24", "grundlagen", "II",
    "Nico und Lea wohnen in einer WG und verbrauchen 2.600 kWh Strom im Jahr. Ihr Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 32 ct je kWh (Modellwerte). Berechne. Runde den Abschlag auf volle Euro auf.",
    [feld("Grundpreis pro Jahr", gpj), feld("Verbrauchskosten", vk), feld("Jahreskosten", jk),
     feld("Abschlag pro Monat", ab, nachkomma=0)],
-   f"Grundpreis: 12 × 12,50 € = {f(gpj)}. Verbrauch: 2.600 kWh × 0,32 € = {f(vk)}. Jahreskosten: {f(gpj)} + {f(vk)} = {f(jk)}. Abschlag: {f(jk)} : 12 = {f(jk/12)}, aufgerundet {ab} €.",
+   f"Grundpreis: 12 × 12,50 € = {f(gpj)}. Verbrauch: 2.600 kWh × 0,32 € = {f(vk)}. Jahreskosten: {f(gpj)} + {f(vk)} = {f(jk)}. Abschlag: {rund(jk, ab)}.",
    "AB 23, Infotext Absatz 2 und 3; AB 23, Aufgabe 2")
 
 # R2 Schulz Nachzahlung
@@ -219,7 +222,7 @@ rechnen("S7-25", "klausur", "II",
    [feld("Verbrauch im Jahr", v, "kWh", 0), feld("Wirkliche Jahreskosten", k), feld("Gezahlte Abschläge im Jahr", gez),
     wahl("Ergebnis der Abrechnung", ["Nachzahlung", "Guthaben"], 0 if d > 0 else 1), feld("Betrag", abs(d)),
     feld("Neuer Abschlag pro Monat", na, nachkomma=0)],
-   f"Verbrauch: {n(neu)} kWh − {n(alt)} kWh = {n(v)} kWh. Kosten: 12 × 13,00 € + {n(v)} kWh × 0,34 € = 156,00 € + {f(eur(v*ap))} = {f(k)}. Gezahlt: 12 × 115,00 € = {f(gez)}. Die Kosten sind höher als die Abschläge, also Nachzahlung: {f(k)} − {f(gez)} = {f(d)}. Neuer Abschlag: {f(k)} : 12 = {f(k/12)}, aufgerundet {na} €.",
+   f"Verbrauch: {n(neu)} kWh − {n(alt)} kWh = {n(v)} kWh. Kosten: 12 × 13,00 € + {n(v)} kWh × 0,34 € = 156,00 € + {f(eur(v*ap))} = {f(k)}. Gezahlt: 12 × 115,00 € = {f(gez)}. Die Kosten sind höher als die Abschläge, also Nachzahlung: {f(k)} − {f(gez)} = {f(d)}. Neuer Abschlag: {rund(k, na)}.",
    "AB 23, Infotext Absatz 3; AB 23, Aufgabe 3",
    tabelle=[["Angabe", "Wert"], ["Zählerstand am 01.01.2026", "23.815 kWh"], ["Zählerstand am 31.12.2026", "27.655 kWh"],
             ["Tarif", "Grundpreis 13,00 € pro Monat, Arbeitspreis 34 ct je kWh"]])
@@ -232,7 +235,7 @@ rechnen("S7-26", "klausur", "II",
    [feld("Wirkliche Jahreskosten", k), feld("Gezahlte Abschläge im Jahr", gez),
     wahl("Ergebnis der Abrechnung", ["Nachzahlung", "Guthaben"], 0 if d > 0 else 1), feld("Betrag", abs(d)),
     feld("Neuer Abschlag pro Monat", na, nachkomma=0)],
-   f"Kosten: 12 × 11,00 € + 1.300 kWh × 0,35 € = 132,00 € + 455,00 € = {f(k)}. Gezahlt: 12 × 52,00 € = {f(gez)}. Er hat mehr gezahlt, als der Strom gekostet hat, also Guthaben: {f(gez)} − {f(k)} = {f(-d)}. Neuer Abschlag: {f(k)} : 12 = {f(k/12)}, aufgerundet {na} €.",
+   f"Kosten: 12 × 11,00 € + 1.300 kWh × 0,35 € = 132,00 € + 455,00 € = {f(k)}. Gezahlt: 12 × 52,00 € = {f(gez)}. Er hat mehr gezahlt, als der Strom gekostet hat, also Guthaben: {f(gez)} − {f(k)} = {f(-d)}. Neuer Abschlag: {rund(k, na)}.",
    "AB 23, Infotext Absatz 3")
 
 # R4 Tarifvergleich Aylin
@@ -286,7 +289,7 @@ daten = {
   "kurzErklaert": [
     "Der Strompreis besteht meist aus zwei Teilen. Den Grundpreis zahlt man jeden Monat in gleicher Höhe, auch wenn man kaum Strom verbraucht. Der Arbeitspreis ist der Preis für jede verbrauchte Kilowattstunde (kWh) und steht in Cent pro kWh. Die Jahreskosten sind deshalb 12 mal der Grundpreis plus Verbrauch mal Arbeitspreis. Den Verbrauch erhält man, wenn man den alten vom neuen Zählerstand abzieht [1].",
     "Bezahlt wird jeden Monat mit einem Abschlag, also einer gleich hohen Vorauszahlung. Einmal im Jahr kommt die Jahresabrechnung. Waren die Abschläge zu niedrig, muss man nachzahlen; waren sie zu hoch, gibt es ein Guthaben. Wer nicht zahlt, bekommt eine Mahnung. Eine Sperre ist erst erlaubt, wenn mindestens zwei Abschläge und mindestens 100 € offen sind, und nur nach Warnung vier Wochen und Brief acht Werktage vorher [1][2].",
-    "Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter mit den meisten Kunden im Ort. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat, danach laufen sie unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3]."
+    "Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter, der die meisten Haushalte im Ort beliefert. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat. Kündigt man nicht, läuft der Vertrag danach unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3]."
   ],
   "quellen": [
     "[1] Verbraucherzentrale: Strom- und Gasrechnung verstehen und prüfen (verbraucherzentrale.de)",

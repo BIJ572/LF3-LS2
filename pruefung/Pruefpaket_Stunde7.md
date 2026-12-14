@@ -2,7 +2,7 @@
 
 Alle Übungsaufgaben der Übungsseite mit Lösung (✔) und Lösungsweg. Alle Namen erfunden, alle Preise Modellwerte.
 
-Bewertung wie in der Klausur: Single Choice 1 P; Multiple Choice (je Aussage richtig/falsch) 4 von 4 = 2 P, 3 von 4 = 1 P; Zuordnen ebenso; Rechnen 1 P je Feld. Abschläge werden auf volle Euro aufgerundet.
+Bewertung wie in der Klausur: Single Choice 1 P; Multiple Choice (je Aussage richtig/falsch) 4 von 4 = 2 P, 3 von 4 = 1 P; Zuordnen: alle richtig = 2 P, ein Fehler = 1 P, sonst 0 P; Rechnen 1 P je Feld. Abschläge werden auf volle Euro aufgerundet.
 
 ## Kurz erklärt (Lesetext auf der Seite)
 
@@ -10,7 +10,7 @@ Der Strompreis besteht meist aus zwei Teilen. Den Grundpreis zahlt man jeden Mon
 
 Bezahlt wird jeden Monat mit einem Abschlag, also einer gleich hohen Vorauszahlung. Einmal im Jahr kommt die Jahresabrechnung. Waren die Abschläge zu niedrig, muss man nachzahlen; waren sie zu hoch, gibt es ein Guthaben. Wer nicht zahlt, bekommt eine Mahnung. Eine Sperre ist erst erlaubt, wenn mindestens zwei Abschläge und mindestens 100 € offen sind, und nur nach Warnung vier Wochen und Brief acht Werktage vorher [1][2].
 
-Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter mit den meisten Kunden im Ort. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat, danach laufen sie unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3].
+Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter, der die meisten Haushalte im Ort beliefert. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat. Kündigt man nicht, läuft der Vertrag danach unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3].
 
 Quellen: [1] Verbraucherzentrale: Strom- und Gasrechnung verstehen und prüfen (verbraucherzentrale.de) · [2] Energiewirtschaftsgesetz, Regeln zur Versorgungsunterbrechung (gesetze-im-internet.de/enwg_2005) · [3] Verbraucherzentrale: Strom- und Gasanbieter wechseln (verbraucherzentrale.de)
 
@@ -110,8 +110,8 @@ Herr Wagner ist in der Grundversorgung. Er hat einen günstigeren Tarif gefunden
 Wie kündigt Herr Wagner seine Grundversorgung richtig?
 
 - A) mit einem Anruf beim Kundenservice
-- B) mündlich im Kundenbüro der Stadtwerke
-- C) mit einer E-Mail an die Stadtwerke  ✔
+- B) mündlich im Kundenbüro des Versorgers
+- C) mit einer E-Mail an den Grundversorger  ✔
 - D) indem er keinen Abschlag mehr zahlt
 
 **Lösungsweg/Begründung:** Die Kündigung muss in Textform erfolgen, also zum Beispiel per Brief oder E-Mail. Ein Anruf oder ein Gespräch reicht nicht.
@@ -211,13 +211,13 @@ Vier Haushalte haben eine Mahnung bekommen und noch nicht bezahlt. Bei welchem H
 
 ## S7-16 · Single Choice · Klausurniveau · AFB III
 
-Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie als Erstes tun?
+Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie tun?
 
 - A) den Brief liegen lassen, bis eine Mahnung kommt
-- B) sich beim Versorger melden und nach Raten fragen  ✔
+- B) die Abrechnung prüfen und nach Raten fragen  ✔
 - C) ab sofort keinen Abschlag mehr an den Versorger zahlen
 
-**Lösungsweg/Begründung:** Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, sich sofort zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.
+**Lösungsweg/Begründung:** Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, zuerst die Abrechnung zu prüfen (Zählernummer, Zählerstände, Zeitraum) und sich dann sofort beim Versorger zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.
 
 *Fundstelle im Unterrichtsmaterial:* AB 23, Infotext, Absatz 4; AB 25, Fall 5
 
@@ -307,7 +307,7 @@ Ordne zu: Gilt die Regel für die Grundversorgung oder für einen Sondervertrag?
 - Mindestlaufzeit von bis zu zwei Jahren möglich → **Sondervertrag**
 - Preiserhöhung per Brief mindestens sechs Wochen vorher → **Grundversorgung**
 - Preiserhöhung mindestens einen Monat vorher mitteilen → **Sondervertrag**
-- kommt beim Einzug automatisch zustande → **Grundversorgung**
+- kommt beim Einzug ohne eigenen Vertrag automatisch zustande → **Grundversorgung**
 - läuft nach der Mindestlaufzeit unbefristet weiter → **Sondervertrag**
 
 **Lösungsweg/Begründung:** Grundversorgung: entsteht automatisch, zwei Wochen Kündigungsfrist, Preiserhöhung sechs Wochen vorher per Brief. Sondervertrag: Mindestlaufzeit höchstens zwei Jahre, danach unbefristet (Verträge seit März 2022), Preiserhöhung mindestens einen Monat vorher.
@@ -418,116 +418,116 @@ Frau Demir verbraucht 2.200 kWh im Jahr. Ihr Arbeitspreis steigt von 29 ct auf 3
 
 ## Rechentrainer (Zufallszahlen)
 
-Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen in diesen Grenzen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler): Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct, Pakettarif effektiv 28–36 ct je kWh im Paket, Mehrverbrauch 40–52 ct, Bonus 50–200 €, Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:
+Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen in diesen Grenzen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler): Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct. Jahresabrechnung: Der alte Abschlag beruht auf einer Schätzung, die 200–700 kWh vom wirklichen Verbrauch abweicht, daher gibt es immer eine Nachzahlung oder ein Guthaben (nie 0 €). Pakettarif: 1.500–4.000 kWh, effektiv 28–36 ct je kWh im Paket, Verbrauch weicht 100–600 kWh von der Paketmenge ab (nie gleich), Mehrverbrauch 40–52 ct. Bonus 50–200 €, höchstens 25 % der Jahreskosten. Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:
 
 ### Jahreskosten und Abschlag
 
-Marek verbraucht 1.350 kWh Strom im Jahr. Tarif: Grundpreis 14,00 € pro Monat, Arbeitspreis 37 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
+Herr Wagner verbraucht 4.050 kWh Strom im Jahr. Tarif: Grundpreis 16,00 € pro Monat, Arbeitspreis 32 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
 
-- Grundpreis pro Jahr: **168,00 €**
-- Verbrauchskosten: **499,50 €**
-- Jahreskosten: **667,50 €**
-- Abschlag pro Monat: **56 €**
+- Grundpreis pro Jahr: **192,00 €**
+- Verbrauchskosten: **1.296,00 €**
+- Jahreskosten: **1.488,00 €**
+- Abschlag pro Monat: **124 €**
 
-**Lösungsweg:** Grundpreis: 12 × 14,00 € = 168,00 €. Verbrauch: 1.350 kWh × 0,37 € = 499,50 €. Jahreskosten: 168,00 € + 499,50 € = 667,50 €. Abschlag: 667,50 € : 12 = 55,63 €, aufgerundet 56 €.
+**Lösungsweg:** Grundpreis: 12 × 16,00 € = 192,00 €. Verbrauch: 4.050 kWh × 0,32 € = 1.296,00 €. Jahreskosten: 192,00 € + 1.296,00 € = 1.488,00 €. Abschlag: 1.488,00 € : 12 = 124,00 €, glatt, nichts aufzurunden.
 
 ### Jahreskosten und Abschlag
 
-Finn verbraucht 1.900 kWh Strom im Jahr. Tarif: Grundpreis 9,50 € pro Monat, Arbeitspreis 30 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
+Marek verbraucht 3.800 kWh Strom im Jahr. Tarif: Grundpreis 9,00 € pro Monat, Arbeitspreis 39 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
 
-- Grundpreis pro Jahr: **114,00 €**
-- Verbrauchskosten: **570,00 €**
-- Jahreskosten: **684,00 €**
-- Abschlag pro Monat: **57 €**
+- Grundpreis pro Jahr: **108,00 €**
+- Verbrauchskosten: **1.482,00 €**
+- Jahreskosten: **1.590,00 €**
+- Abschlag pro Monat: **133 €**
 
-**Lösungsweg:** Grundpreis: 12 × 9,50 € = 114,00 €. Verbrauch: 1.900 kWh × 0,30 € = 570,00 €. Jahreskosten: 114,00 € + 570,00 € = 684,00 €. Abschlag: 684,00 € : 12 = 57,00 €, aufgerundet 57 €.
+**Lösungsweg:** Grundpreis: 12 × 9,00 € = 108,00 €. Verbrauch: 3.800 kWh × 0,39 € = 1.482,00 €. Jahreskosten: 108,00 € + 1.482,00 € = 1.590,00 €. Abschlag: 1.590,00 € : 12 = 132,50 €, aufgerundet 133 €.
 
 ### Jahresabrechnung
 
-Jahresabrechnung von Aylin. Es wurde jeden Monat ein Abschlag von 103 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
+Jahresabrechnung von Aylin. Es wurde jeden Monat ein Abschlag von 157 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
 
 | Angabe | Wert |
 |---|---|
-| Zählerstand alt | 29.724 kWh |
-| Zählerstand neu | 32.624 kWh |
-| Tarif | Grundpreis 13,50 € pro Monat, Arbeitspreis 32 ct je kWh |
+| Zählerstand alt | 39.111 kWh |
+| Zählerstand neu | 43.011 kWh |
+| Tarif | Grundpreis 12,00 € pro Monat, Arbeitspreis 38 ct je kWh |
 
-- Verbrauch im Jahr: **2.900 kWh**
-- Wirkliche Jahreskosten: **1.090,00 €**
-- Gezahlte Abschläge im Jahr: **1.236,00 €**
+- Verbrauch im Jahr: **3.900 kWh**
+- Wirkliche Jahreskosten: **1.626,00 €**
+- Gezahlte Abschläge im Jahr: **1.884,00 €**
 - Ergebnis der Abrechnung: **Guthaben**
-- Betrag: **146,00 €**
-- Neuer Abschlag pro Monat: **91 €**
+- Betrag: **258,00 €**
+- Neuer Abschlag pro Monat: **136 €**
 
-**Lösungsweg:** Verbrauch: 32.624 − 29.724 = 2.900 kWh. Kosten: 12 × 13,50 € + 2.900 kWh × 0,32 € = 1.090,00 €. Gezahlt: 12 × 103,00 € = 1.236,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.236,00 € − 1.090,00 € = 146,00 €. Neuer Abschlag: 1.090,00 € : 12 = 90,83 €, aufgerundet 91 €.
+**Lösungsweg:** Verbrauch: 43.011 − 39.111 = 3.900 kWh. Kosten: 12 × 12,00 € + 3.900 kWh × 0,38 € = 1.626,00 €. Gezahlt: 12 × 157,00 € = 1.884,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.884,00 € − 1.626,00 € = 258,00 €. Neuer Abschlag: 1.626,00 € : 12 = 135,50 €, aufgerundet 136 €.
 
 ### Jahresabrechnung
 
-Jahresabrechnung von Marek. Es wurde jeden Monat ein Abschlag von 50 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
+Jahresabrechnung von Finn. Es wurde jeden Monat ein Abschlag von 134 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
 
 | Angabe | Wert |
 |---|---|
-| Zählerstand alt | 57.565 kWh |
-| Zählerstand neu | 59.705 kWh |
-| Tarif | Grundpreis 12,50 € pro Monat, Arbeitspreis 26 ct je kWh |
+| Zählerstand alt | 23.889 kWh |
+| Zählerstand neu | 28.189 kWh |
+| Tarif | Grundpreis 14,00 € pro Monat, Arbeitspreis 32 ct je kWh |
 
-- Verbrauch im Jahr: **2.140 kWh**
-- Wirkliche Jahreskosten: **706,40 €**
-- Gezahlte Abschläge im Jahr: **600,00 €**
-- Ergebnis der Abrechnung: **Nachzahlung**
-- Betrag: **106,40 €**
-- Neuer Abschlag pro Monat: **59 €**
+- Verbrauch im Jahr: **4.300 kWh**
+- Wirkliche Jahreskosten: **1.544,00 €**
+- Gezahlte Abschläge im Jahr: **1.608,00 €**
+- Ergebnis der Abrechnung: **Guthaben**
+- Betrag: **64,00 €**
+- Neuer Abschlag pro Monat: **129 €**
 
-**Lösungsweg:** Verbrauch: 59.705 − 57.565 = 2.140 kWh. Kosten: 12 × 12,50 € + 2.140 kWh × 0,26 € = 706,40 €. Gezahlt: 12 × 50,00 € = 600,00 €. Die Kosten sind höher als die Abschläge, also Nachzahlung: 706,40 € − 600,00 € = 106,40 €. Neuer Abschlag: 706,40 € : 12 = 58,87 €, aufgerundet 59 €.
-
-### Neukundenbonus über zwei Jahre
-
-Lara verbraucht 3.200 kWh im Jahr. Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 31 ct je kWh, Neukundenbonus 200,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
-
-- Kosten 1. Jahr: **942,00 €**
-- Kosten 2. Jahr: **1.142,00 €**
-- Kosten für beide Jahre zusammen: **2.084,00 €**
-
-**Lösungsweg:** Ohne Bonus: 12 × 12,50 € + 3.200 kWh × 0,31 € = 1.142,00 €. 1. Jahr: 1.142,00 € − 200,00 € = 942,00 €. 2. Jahr: 1.142,00 €. Zusammen: 2.084,00 €.
+**Lösungsweg:** Verbrauch: 28.189 − 23.889 = 4.300 kWh. Kosten: 12 × 14,00 € + 4.300 kWh × 0,32 € = 1.544,00 €. Gezahlt: 12 × 134,00 € = 1.608,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.608,00 € − 1.544,00 € = 64,00 €. Neuer Abschlag: 1.544,00 € : 12 = 128,67 €, aufgerundet 129 €.
 
 ### Neukundenbonus über zwei Jahre
 
-Finn verbraucht 3.300 kWh im Jahr. Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 35 ct je kWh, Neukundenbonus 70,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
+Frau Demir verbraucht 2.000 kWh im Jahr. Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 30 ct je kWh, Neukundenbonus 110,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
 
-- Kosten 1. Jahr: **1.235,00 €**
-- Kosten 2. Jahr: **1.305,00 €**
-- Kosten für beide Jahre zusammen: **2.540,00 €**
+- Kosten 1. Jahr: **640,00 €**
+- Kosten 2. Jahr: **750,00 €**
+- Kosten für beide Jahre zusammen: **1.390,00 €**
 
-**Lösungsweg:** Ohne Bonus: 12 × 12,50 € + 3.300 kWh × 0,35 € = 1.305,00 €. 1. Jahr: 1.305,00 € − 70,00 € = 1.235,00 €. 2. Jahr: 1.305,00 €. Zusammen: 2.540,00 €.
+**Lösungsweg:** Ohne Bonus: 12 × 12,50 € + 2.000 kWh × 0,30 € = 750,00 €. 1. Jahr: 750,00 € − 110,00 € = 640,00 €. 2. Jahr: 750,00 €. Zusammen: 1.390,00 €.
+
+### Neukundenbonus über zwei Jahre
+
+Herr Wagner verbraucht 2.900 kWh im Jahr. Tarif: Grundpreis 8,00 € pro Monat, Arbeitspreis 36 ct je kWh, Neukundenbonus 100,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
+
+- Kosten 1. Jahr: **1.040,00 €**
+- Kosten 2. Jahr: **1.140,00 €**
+- Kosten für beide Jahre zusammen: **2.180,00 €**
+
+**Lösungsweg:** Ohne Bonus: 12 × 8,00 € + 2.900 kWh × 0,36 € = 1.140,00 €. 1. Jahr: 1.140,00 € − 100,00 € = 1.040,00 €. 2. Jahr: 1.140,00 €. Zusammen: 2.180,00 €.
 
 ### Pakettarif
 
-Tarek hat einen Pakettarif: 1.176,00 € für 3.700 kWh im Jahr. Jede weitere kWh kostet 46 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 3.600 kWh. Wie viel kostet der Strom im Jahr?
+Lara hat einen Pakettarif: 1.064,00 € für 3.800 kWh im Jahr. Jede weitere kWh kostet 41 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 4.300 kWh. Wie viel kostet der Strom im Jahr?
 
-- Kosten im Jahr: **1.176,00 €**
+- Kosten im Jahr: **1.269,00 €**
 
-**Lösungsweg:** Der Verbrauch liegt unter der Paketmenge. Es gibt nichts zurück, die Kosten bleiben 1.176,00 €.
+**Lösungsweg:** 500 kWh mehr als im Paket. 1.064,00 € + 500 kWh × 0,41 € = 1.269,00 €.
 
 ### Pakettarif
 
-Nico hat einen Pakettarif: 772,00 € für 2.400 kWh im Jahr. Jede weitere kWh kostet 51 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 3.000 kWh. Wie viel kostet der Strom im Jahr?
+Nico hat einen Pakettarif: 592,00 € für 1.900 kWh im Jahr. Jede weitere kWh kostet 40 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 2.100 kWh. Wie viel kostet der Strom im Jahr?
 
-- Kosten im Jahr: **1.078,00 €**
+- Kosten im Jahr: **672,00 €**
 
-**Lösungsweg:** 600 kWh mehr als im Paket. 772,00 € + 600 kWh × 0,51 € = 1.078,00 €.
-
-### Preiserhöhung
-
-Frau Albers verbraucht 1.200 kWh im Jahr. Der Arbeitspreis steigt von 27 ct auf 31 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Frau Albers im Jahr mehr bezahlen?
-
-- Mehrkosten pro Jahr: **48,00 €**
-
-**Lösungsweg:** Der Preis steigt um 4 ct je kWh. 1.200 kWh × 0,04 € = 48,00 € mehr im Jahr.
+**Lösungsweg:** 200 kWh mehr als im Paket. 592,00 € + 200 kWh × 0,40 € = 672,00 €.
 
 ### Preiserhöhung
 
-Herr Özkan verbraucht 3.600 kWh im Jahr. Der Arbeitspreis steigt von 33 ct auf 40 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Herr Özkan im Jahr mehr bezahlen?
+Marek verbraucht 1.400 kWh im Jahr. Der Arbeitspreis steigt von 31 ct auf 36 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Marek im Jahr mehr bezahlen?
 
-- Mehrkosten pro Jahr: **252,00 €**
+- Mehrkosten pro Jahr: **70,00 €**
 
-**Lösungsweg:** Der Preis steigt um 7 ct je kWh. 3.600 kWh × 0,07 € = 252,00 € mehr im Jahr.
+**Lösungsweg:** Der Preis steigt um 5 ct je kWh. 1.400 kWh × 0,05 € = 70,00 € mehr im Jahr.
+
+### Preiserhöhung
+
+Kemal verbraucht 3.400 kWh im Jahr. Der Arbeitspreis steigt von 34 ct auf 38 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Kemal im Jahr mehr bezahlen?
+
+- Mehrkosten pro Jahr: **136,00 €**
+
+**Lösungsweg:** Der Preis steigt um 4 ct je kWh. 3.400 kWh × 0,04 € = 136,00 € mehr im Jahr.

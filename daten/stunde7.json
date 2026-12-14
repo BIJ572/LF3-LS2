@@ -5,7 +5,7 @@
  "kurzErklaert": [
   "Der Strompreis besteht meist aus zwei Teilen. Den Grundpreis zahlt man jeden Monat in gleicher Höhe, auch wenn man kaum Strom verbraucht. Der Arbeitspreis ist der Preis für jede verbrauchte Kilowattstunde (kWh) und steht in Cent pro kWh. Die Jahreskosten sind deshalb 12 mal der Grundpreis plus Verbrauch mal Arbeitspreis. Den Verbrauch erhält man, wenn man den alten vom neuen Zählerstand abzieht [1].",
   "Bezahlt wird jeden Monat mit einem Abschlag, also einer gleich hohen Vorauszahlung. Einmal im Jahr kommt die Jahresabrechnung. Waren die Abschläge zu niedrig, muss man nachzahlen; waren sie zu hoch, gibt es ein Guthaben. Wer nicht zahlt, bekommt eine Mahnung. Eine Sperre ist erst erlaubt, wenn mindestens zwei Abschläge und mindestens 100 € offen sind, und nur nach Warnung vier Wochen und Brief acht Werktage vorher [1][2].",
-  "Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter mit den meisten Kunden im Ort. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat, danach laufen sie unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3]."
+  "Wer keinen Vertrag abschließt, landet automatisch in der Grundversorgung beim Anbieter, der die meisten Haushalte im Ort beliefert. Sie ist mit zwei Wochen Frist kündbar, aber oft teuer. Alle anderen Verträge heißen Sonderverträge: Die Mindestlaufzeit ist höchstens zwei Jahre, die Kündigungsfrist höchstens ein Monat. Kündigt man nicht, läuft der Vertrag danach unbefristet weiter. Bei einer Preiserhöhung darf man ohne Frist zum Tag der Erhöhung kündigen. Beim Tarifvergleich sollte man die Kosten ohne Bonus rechnen und Vorkasse sowie Pakettarife meiden [3]."
  ],
  "quellen": [
   "[1] Verbraucherzentrale: Strom- und Gasrechnung verstehen und prüfen (verbraucherzentrale.de)",
@@ -223,11 +223,11 @@
      "richtig": false
     },
     {
-     "text": "mündlich im Kundenbüro der Stadtwerke",
+     "text": "mündlich im Kundenbüro des Versorgers",
      "richtig": false
     },
     {
-     "text": "mit einer E-Mail an die Stadtwerke",
+     "text": "mit einer E-Mail an den Grundversorger",
      "richtig": true
     },
     {
@@ -440,14 +440,14 @@
    "afb": "III",
    "format": "sc",
    "punkte": 1,
-   "stamm": "Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie als Erstes tun?",
+   "stamm": "Frau Albers soll nach der Jahresabrechnung 330 € nachzahlen. So viel Geld hat sie im Moment nicht. Was sollte sie tun?",
    "optionen": [
     {
      "text": "den Brief liegen lassen, bis eine Mahnung kommt",
      "richtig": false
     },
     {
-     "text": "sich beim Versorger melden und nach Raten fragen",
+     "text": "die Abrechnung prüfen und nach Raten fragen",
      "richtig": true
     },
     {
@@ -455,7 +455,7 @@
      "richtig": false
     }
    ],
-   "erklaerung": "Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, sich sofort zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.",
+   "erklaerung": "Wer nicht zahlt, bekommt Mahnungen, und später droht eine Sperre. Besser ist es, zuerst die Abrechnung zu prüfen (Zählernummer, Zählerstände, Zeitraum) und sich dann sofort beim Versorger zu melden und nach einer Ratenzahlung zu fragen. Droht in der Grundversorgung eine Sperre, muss der Versorger auf Wunsch zinsfreie Raten anbieten.",
    "fundstelle": "AB 23, Infotext, Absatz 4; AB 25, Fall 5"
   },
   {
@@ -655,7 +655,7 @@
      "gruppe": 1
     },
     {
-     "text": "kommt beim Einzug automatisch zustande",
+     "text": "kommt beim Einzug ohne eigenen Vertrag automatisch zustande",
      "gruppe": 0
     },
     {

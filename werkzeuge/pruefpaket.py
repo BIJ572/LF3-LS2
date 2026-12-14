@@ -7,7 +7,7 @@ d = json.loads((root / "daten" / f"stunde{n}.json").read_text(encoding="utf-8"))
 def z(x, nk): s = f"{x:,.{nk}f}"; return s.replace(",", "X").replace(".", ",").replace("X", ".")
 L = [f"# Prüfpaket Stunde {n}: {d['titel']}", "",
      "Alle Übungsaufgaben der Übungsseite mit Lösung (✔) und Lösungsweg. Alle Namen erfunden, alle Preise Modellwerte.", "",
-     "Bewertung wie in der Klausur: Single Choice 1 P; Multiple Choice (je Aussage richtig/falsch) 4 von 4 = 2 P, 3 von 4 = 1 P; Zuordnen ebenso; Rechnen 1 P je Feld. Abschläge werden auf volle Euro aufgerundet.", "",
+     "Bewertung wie in der Klausur: Single Choice 1 P; Multiple Choice (je Aussage richtig/falsch) 4 von 4 = 2 P, 3 von 4 = 1 P; Zuordnen: alle richtig = 2 P, ein Fehler = 1 P, sonst 0 P; Rechnen 1 P je Feld. Abschläge werden auf volle Euro aufgerundet.", "",
      "## Kurz erklärt (Lesetext auf der Seite)", ""] + [p + "\n" for p in d["kurzErklaert"]] + ["Quellen: " + " · ".join(d["quellen"]), ""]
 for a in d["aufgaben"]:
     art = {"sc": "Single Choice", "kprim": "Multiple Choice", "rechnen": "Rechnen", "zuordnen": "Zuordnen"}[a["format"]]
@@ -33,7 +33,7 @@ for(const t of (T[{n}]||[])){{for(let i=0;i<2;i++){{const a=T.neu(t.key);out.pus
     try:
         bsp = json.loads(subprocess.run(["node", "-e", js], capture_output=True, text=True, check=True).stdout)
         L += ["## Rechentrainer (Zufallszahlen)", "",
-              "Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen in diesen Grenzen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler): Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct, Pakettarif effektiv 28–36 ct je kWh im Paket, Mehrverbrauch 40–52 ct, Bonus 50–200 €, Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:", ""]
+              "Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen in diesen Grenzen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler): Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct. Jahresabrechnung: Der alte Abschlag beruht auf einer Schätzung, die 200–700 kWh vom wirklichen Verbrauch abweicht, daher gibt es immer eine Nachzahlung oder ein Guthaben (nie 0 €). Pakettarif: 1.500–4.000 kWh, effektiv 28–36 ct je kWh im Paket, Verbrauch weicht 100–600 kWh von der Paketmenge ab (nie gleich), Mehrverbrauch 40–52 ct. Bonus 50–200 €, höchstens 25 % der Jahreskosten. Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:", ""]
         for b in bsp:
             a = b["a"]; L += [f"### {b['name']}", "", a["stamm"], ""]
             if a.get("tabelle"): L += ["| " + " | ".join(a["tabelle"][0]) + " |", "|---|---|"] + ["| " + " | ".join(r) + " |" for r in a["tabelle"][1:]] + [""]
