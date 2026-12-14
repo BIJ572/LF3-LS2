@@ -10,7 +10,7 @@ Personenbezogene Daten sind alle Angaben, die zu einer bestimmten Person gehöre
 
 Ein Unternehmen darf Daten nur mit einem erlaubten Grund nutzen: wegen eines Vertrags, wegen eines Gesetzes oder mit einer Einwilligung. Die Einwilligung muss aktiv erteilt werden; ein vorher gesetztes Häkchen zählt nicht. Man kann sie jederzeit widerrufen. Außerdem gilt Datensparsamkeit. Man hat das Recht auf kostenlose Auskunft (in der Regel innerhalb eines Monats), auf Löschung (Rechnungen müssen aber mehrere Jahre aufbewahrt werden) und auf Widerspruch gegen Werbung [1][2].
 
-Werbeanrufe sind nur mit vorheriger ausdrücklicher Einwilligung erlaubt. Zählernummer, Stromrechnung und IBAN gibt man nie an Unbekannte am Telefon oder an der Haustür, sonst droht ein untergeschobener Vertrag. Ein Stromvertrag außerhalb der Grundversorgung braucht Textform, und man kann ihn in der Regel 14 Tage lang widerrufen. Phishing erkennt man an Zeitdruck, fremden Links, allgemeiner Anrede und Fragen nach Passwörtern [3][4].
+Werbeanrufe sind nur mit vorheriger ausdrücklicher Einwilligung erlaubt. Zählernummer, Stromrechnung und IBAN gibt man nie an Unbekannte am Telefon oder an der Haustür, sonst droht ein untergeschobener Vertrag. Ein Stromvertrag außerhalb der Grundversorgung braucht Textform. Wurde ein Vertrag am Telefon, im Internet oder an der Haustür geschlossen, kann man ihn in der Regel 14 Tage lang widerrufen. Phishing erkennt man an Zeitdruck, fremden Links, allgemeiner Anrede und Fragen nach Passwörtern [3][4].
 
 Quellen: [1] Datenschutz-Grundverordnung (DSGVO) · [2] Verbraucherzentrale: Datenschutz und Auskunftsrecht (verbraucherzentrale.de) · [3] Verbraucherzentrale: Untergeschobene Strom- und Gasverträge (verbraucherzentrale.de) · [4] BSI: Phishing erkennen (bsi.bund.de)
 
@@ -60,9 +60,9 @@ Im Online-Formular eines Stromanbieters ist ein Häkchen schon gesetzt: „Ich b
 - A) Die Einwilligung gilt, weil Emma das Formular selbst abgeschickt hat.
 - B) Die Einwilligung gilt nicht, weil Emma nicht aktiv zugestimmt hat.  ✔
 - C) Die Einwilligung gilt, kann aber nur per Brief wieder widerrufen werden.
-- D) Die Einwilligung gilt nur für Anrufe, aber nicht für E-Mails.
+- D) Die Einwilligung gilt nicht, weil man sie nur auf Papier geben kann.
 
-**Lösungsweg/Begründung:** Eine Einwilligung muss aktiv erteilt werden. Ein Häkchen, das schon vorher gesetzt ist, zählt nicht. Emma hat also nicht wirksam eingewilligt.
+**Lösungsweg/Begründung:** Eine Einwilligung muss aktiv erteilt werden. Ein Häkchen, das schon vorher gesetzt ist, zählt nicht. Emma hat also nicht wirksam eingewilligt. Eine aktive Einwilligung im Online-Formular wäre dagegen gültig.
 
 *Fundstelle im Unterrichtsmaterial:* AB 26, Infotext, Absatz 3
 
@@ -71,11 +71,11 @@ Im Online-Formular eines Stromanbieters ist ein Häkchen schon gesetzt: „Ich b
 Finn hat nie in Werbeanrufe eingewilligt. Ein Energieanbieter ruft ihn an und bietet ihm einen günstigeren Stromtarif an. Wie ist der Anruf zu beurteilen?
 
 - A) erlaubt, weil Finn dadurch Geld sparen könnte
-- B) erlaubt, weil Finn jederzeit auflegen kann
+- B) nicht erlaubt, weil Werbeanrufe immer verboten sind
 - C) nicht erlaubt, weil Finn nie eingewilligt hat  ✔
 - D) erlaubt, wenn Finn in der Grundversorgung ist
 
-**Lösungsweg/Begründung:** Werbeanrufe sind bei Verbraucherinnen und Verbrauchern nur erlaubt, wenn sie vorher ausdrücklich eingewilligt haben. Finn hat das nie getan.
+**Lösungsweg/Begründung:** Werbeanrufe sind bei Verbraucherinnen und Verbrauchern nur erlaubt, wenn sie vorher ausdrücklich eingewilligt haben. Sie sind also nicht immer verboten. Finn hat aber nie eingewilligt.
 
 *Fundstelle im Unterrichtsmaterial:* AB 27, Infotext, Absatz 1
 
@@ -94,11 +94,11 @@ Ein Mann klingelt bei Marek. Er möchte „nur kurz die letzte Stromrechnung fot
 
 ## S8-07 · Single Choice · Klausurniveau · AFB II
 
-Herr Özkan sagt am Telefon „Ja“ zu einem neuen Stromvertrag. Es ist kein Grundversorgungsvertrag. Danach bekommt er nichts per E-Mail oder Brief. Was gilt nach dem Infotext?
+Herr Özkan sagt am Telefon „Ja“ zu einem neuen Stromvertrag. Es ist kein Grundversorgungsvertrag. Danach bekommt er nichts per E-Mail oder Brief. Was gilt?
 
 - A) Durch das „Ja“ am Telefon ist der Vertrag wirksam.
 - B) Der Vertrag gilt, sobald der neue Anbieter den Strom liefert.
-- C) Der Vertrag gilt erst einmal für die ersten zwölf Monate.
+- C) Er kann nicht widerrufen, weil er „Ja“ gesagt hat.
 - D) Ein „Ja“ am Telefon allein reicht nicht für den Vertrag.  ✔
 
 **Lösungsweg/Begründung:** Ein Stromvertrag außerhalb der Grundversorgung muss in Textform geschlossen werden, zum Beispiel per E-Mail oder Brief. Ein „Ja“ am Telefon reicht allein nicht aus. Sicherheitshalber kann Herr Özkan trotzdem widerrufen.
@@ -151,6 +151,7 @@ Jonah hat auf einer gefälschten Internetseite das Passwort für sein Onlinebank
 - A) abwarten, ob in den nächsten Tagen Geld fehlt
 - B) die Bank anrufen und das Konto sperren lassen  ✔
 - C) nur das Passwort für sein E-Mail-Konto ändern
+- D) den Browserverlauf löschen und dann abwarten
 
 **Lösungsweg/Begründung:** Wer schon Daten eingegeben hat, sollte sofort die Bank anrufen und das Konto sperren lassen (Sperr-Notruf 116 116). Danach Passwörter ändern und Anzeige bei der Polizei erstatten.
 

@@ -10,7 +10,7 @@ Ein Haushaltsplan zeigt alle Einnahmen und Ausgaben eines Monats. Lohn und Gehal
 
 Einnahmen minus alle Ausgaben ergibt den Saldo. Ist er positiv, ist es ein Überschuss (auch Puffer genannt), ist er negativ, ein Defizit. Wie stark Energiekosten belasten, zeigt ihr Anteil an den Einnahmen: Teil : Ganzes × 100. Mieter zahlen die Heizung oft als Vorauszahlung über die Nebenkosten; der Vermieter rechnet einmal im Jahr ab und darf die Vorauszahlung danach in Textform anpassen [1][3].
 
-Wer ein Defizit hat, prüft zuerst seine Verträge und spart dann Energie: Eingesparte kWh mal Arbeitspreis ergibt die Ersparnis, Leistung in kW mal Stunden ergibt kWh. Beim Heizen gilt als Faustregel: Jedes Grad weniger spart etwa 6 % Heizenergie; im Wohnzimmer reichen 20 °C, und man lüftet mit weit offenem Fenster statt dauerhaft gekippt. Den Abschlag einfach zu senken hilft nicht. Reicht das Geld nicht, kann man nach Raten fragen, Wohngeld prüfen lassen und sich beraten lassen [1][4].
+Wer ein Defizit hat, prüft zuerst seine Verträge und spart dann Energie: Eingesparte kWh mal Arbeitspreis ergibt die Ersparnis, Leistung in kW mal Stunden ergibt kWh. Beim Heizen gilt als Faustregel: Jedes Grad weniger spart etwa 6 % Heizenergie; im Wohnzimmer reichen 20 °C, und man lüftet kurz mit weit offenem Fenster, statt es dauerhaft zu kippen. Den Abschlag einfach zu senken hilft nicht. Reicht das Geld nicht, kann man nach Raten fragen, Wohngeld prüfen lassen und sich beraten lassen [1][4].
 
 Quellen: [1] Verbraucherzentrale: Check dein Budget; Energiekosten im Griff (verbraucherzentrale.de) · [2] Bundesfamilienministerium: Kindergeld (familienportal.de) · [3] Bürgerliches Gesetzbuch, Regeln zu Nebenkosten (gesetze-im-internet.de/bgb) · [4] Umweltbundesamt: Heizen, Raumtemperatur (umweltbundesamt.de)
 
@@ -187,7 +187,7 @@ Familie Schulz hat einen Wäschetrockner mit 2.500 Watt. Eine Ladung dauert 2 St
 
 ## S9-12 · Rechnen · Klausurniveau · AFB II
 
-Familie Demir heizt ihre Wohnung bisher auf 24 °C. Die Heizung kostet 1.500,00 € im Jahr (Modellwert). Jetzt will sie auf 20 °C heizen. Nutze die Faustregel aus dem Infotext.
+Familie Demir heizt ihre Wohnung bisher auf 24 °C. Die Heizung kostet 1.500,00 € im Jahr (Modellwert). Jetzt will sie auf 20 °C heizen. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %.
 
 - Ersparnis in Prozent: **24 %**
 - Ersparnis pro Jahr: **360,00 €**
@@ -327,170 +327,170 @@ Tim wohnt zur Miete. Prüfe die Aussagen zu den Nebenkosten.
 
 ## Rechentrainer (Zufallszahlen)
 
-Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler). Grenzen: Monatsbeträge 5–60 €, als Jahres- oder Quartalsbetrag vorgegeben (immer glatt teilbar). Haushaltsplan: vier Fixkosten und drei variable Kosten aus realistischen Spannen (z. B. Kaltmiete 450–1.100 €, Lebensmittel 200–950 €), Saldo zwischen −120 € und +150 €, nie 0 €. Energieanteil: Einnahmen 1.100–4.200 €, Strom 45–160 €, Nebenkosten 120–320 €. Strom sparen: drei Maßnahmen mit Richtwerten (z. B. Standby 40–140 kWh, Leine statt Trockner 100–300 kWh), 28–40 ct. Geräte: Föhn, Heizlüfter, Backofen, Wäschetrockner, Klimagerät mit 1.000–2.500 W, 0,5–3 Stunden an 20–240 Tagen. Heizen: 21→20, 22→21, 23→20, 24→20 oder 25→21 °C (nie genau 2 Grad, um nicht den LF1-Fachcheck vorwegzunehmen), Heizkosten 900–2.400 € pro Jahr, Faustregel 6 % je Grad. Hier je zwei Beispiele, die der Trainer erzeugt hat:
+Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler). Grenzen (Modellwerte): Monatsbeträge je Posten realistisch (Kfz-Versicherung 25–60 €, Kfz-Steuer 10–30 €, Haftpflicht 5–15 €, Hausrat 5–20 €, Wasser-Abschlag 15–45 €, Verein 8–25 €, Zeitschriften 5–15 €), als Jahres- oder Quartalsbetrag vorgegeben (immer glatt teilbar). Haushaltsplan einer Einzelperson: Kaltmiete 400–750 € ist immer dabei, dazu drei weitere Fixkosten und drei variable Kosten (Lebensmittel und Drogerie 200–450 €), Saldo zwischen −120 € und +150 €, nie 0 €. Energieanteil: Einnahmen 1.100–4.200 €, Strom 45–160 € und Nebenkosten 120–320 €; bei Einnahmen unter 1.800 € höchstens 90 € Strom und 220 € Nebenkosten. Strom sparen: drei Maßnahmen mit Richtwerten (z. B. Standby 40–140 kWh, Leine statt Trockner 100–300 kWh), 28–40 ct. Geräte mit eigenen Spannen: Föhn 1.500/2.000 W, 0,25–0,5 h an 120–240 Tagen; Heizlüfter 2.000 W, 0,5–2 h an 60–180 Tagen; Backofen 2.500 W, 0,5–1,5 h an 80–200 Tagen; Wäschetrockner 2.000/2.500 W, 1,5–2,5 h an 60–140 Tagen; Klimagerät 1.000/1.200 W, 1–3 h an 20–60 Tagen (kWh immer ganzzahlig). Heizen: 21→20, 22→21, 23→20, 24→20 oder 25→21 °C (nie genau 2 Grad, um nicht den LF1-Fachcheck vorwegzunehmen), Heizkosten 900–2.400 € pro Jahr, Faustregel 6 % je Grad. Hier je zwei Beispiele, die der Trainer erzeugt hat:
 
 ### Auf den Monat umrechnen
 
-Jonah zahlt einige Ausgaben nicht jeden Monat. Rechne jede Ausgabe auf einen Monat um.
+Marek zahlt einige Ausgaben nicht jeden Monat. Rechne jede Ausgabe auf einen Monat um.
 
 | Ausgabe | Betrag |
 |---|---|
-| Kfz-Versicherung | 228,00 € einmal im Jahr |
-| Wasser-Abschlag | 15,00 € alle drei Monate |
-| Zeitschriften-Abo | 148,50 € alle drei Monate |
+| Kfz-Steuer | 258,00 € einmal im Jahr |
+| Vereinsbeitrag | 156,00 € einmal im Jahr |
+| Wasser-Abschlag | 112,50 € alle drei Monate |
 
-- Kfz-Versicherung pro Monat: **19,00 €**
-- Wasser-Abschlag pro Monat: **5,00 €**
-- Zeitschriften-Abo pro Monat: **49,50 €**
+- Kfz-Steuer pro Monat: **21,50 €**
+- Vereinsbeitrag pro Monat: **13,00 €**
+- Wasser-Abschlag pro Monat: **37,50 €**
 
-**Lösungsweg:** Jahresbeträge teilt man durch 12, Beträge für drei Monate durch 3. Kfz-Versicherung: 228,00 € : 12 = 19,00 €. Wasser-Abschlag: 15,00 € : 3 = 5,00 €. Zeitschriften-Abo: 148,50 € : 3 = 49,50 €.
+**Lösungsweg:** Jahresbeträge teilt man durch 12, Beträge für drei Monate durch 3. Kfz-Steuer: 258,00 € : 12 = 21,50 €. Vereinsbeitrag: 156,00 € : 12 = 13,00 €. Wasser-Abschlag: 112,50 € : 3 = 37,50 €.
 
 ### Auf den Monat umrechnen
 
-Nico zahlt einige Ausgaben nicht jeden Monat. Rechne jede Ausgabe auf einen Monat um.
+Lara zahlt einige Ausgaben nicht jeden Monat. Rechne jede Ausgabe auf einen Monat um.
 
 | Ausgabe | Betrag |
 |---|---|
-| Kfz-Versicherung | 264,00 € einmal im Jahr |
-| Kfz-Steuer | 330,00 € einmal im Jahr |
-| Vereinsbeitrag | 600,00 € einmal im Jahr |
+| Kfz-Versicherung | 702,00 € einmal im Jahr |
+| Kfz-Steuer | 156,00 € einmal im Jahr |
+| Haftpflichtversicherung | 162,00 € einmal im Jahr |
 
-- Kfz-Versicherung pro Monat: **22,00 €**
-- Kfz-Steuer pro Monat: **27,50 €**
-- Vereinsbeitrag pro Monat: **50,00 €**
+- Kfz-Versicherung pro Monat: **58,50 €**
+- Kfz-Steuer pro Monat: **13,00 €**
+- Haftpflichtversicherung pro Monat: **13,50 €**
 
-**Lösungsweg:** Jahresbeträge teilt man durch 12, Beträge für drei Monate durch 3. Kfz-Versicherung: 264,00 € : 12 = 22,00 €. Kfz-Steuer: 330,00 € : 12 = 27,50 €. Vereinsbeitrag: 600,00 € : 12 = 50,00 €.
-
-### Haushaltsplan und Saldo
-
-Tarek hat 2.487,00 € Einnahmen im Monat. Hier sind die Ausgaben. Ordne sie selbst in Fixkosten und variable Kosten ein und berechne.
-
-| Ausgabe | Betrag pro Monat |
-|---|---|
-| Deutschlandticket | 63,00 € |
-| Nebenkosten-Vorauszahlung | 295,00 € |
-| Kreditrate | 190,00 € |
-| Lebensmittel und Drogerie | 870,00 € |
-| Kleidung | 150,00 € |
-| Kaltmiete | 710,00 € |
-| Freizeit | 140,00 € |
-
-- Summe Fixkosten: **1.258,00 €**
-- Summe variable Kosten: **1.160,00 €**
-- Saldo: **69,00 €**
-- Der Saldo ist ein …: **Überschuss**
-
-**Lösungsweg:** Fixkosten: Kaltmiete, Kreditrate, Nebenkosten-Vorauszahlung, Deutschlandticket = 1.258,00 €. Variable Kosten: Lebensmittel und Drogerie, Kleidung, Freizeit = 1.160,00 €. Saldo: 2.487,00 € − 1.258,00 € − 1.160,00 € = 69,00 €. Positiv, also ein Überschuss.
+**Lösungsweg:** Jahresbeträge teilt man durch 12, Beträge für drei Monate durch 3. Kfz-Versicherung: 702,00 € : 12 = 58,50 €. Kfz-Steuer: 156,00 € : 12 = 13,00 €. Haftpflichtversicherung: 162,00 € : 12 = 13,50 €.
 
 ### Haushaltsplan und Saldo
 
-Jonah hat 1.471,00 € Einnahmen im Monat. Hier sind die Ausgaben. Ordne sie selbst in Fixkosten und variable Kosten ein und berechne.
+Frau Albers hat 1.486,00 € Einnahmen im Monat. Hier sind die Ausgaben. Ordne sie selbst in Fixkosten und variable Kosten ein und berechne.
 
 | Ausgabe | Betrag pro Monat |
 |---|---|
+| Kleidung | 30,00 € |
+| Kaltmiete | 590,00 € |
+| Kreditrate | 250,00 € |
+| Freizeit | 110,00 € |
+| Nebenkosten-Vorauszahlung | 170,00 € |
+| Lebensmittel und Drogerie | 300,00 € |
+| Versicherungen | 47,00 € |
+
+- Summe Fixkosten: **1.057,00 €**
+- Summe variable Kosten: **440,00 €**
+- Saldo: **-11,00 €**
+- Der Saldo ist ein …: **Defizit**
+
+**Lösungsweg:** Fixkosten: Kaltmiete, Versicherungen, Kreditrate, Nebenkosten-Vorauszahlung = 1.057,00 €. Variable Kosten: Lebensmittel und Drogerie, Kleidung, Freizeit = 440,00 €. Saldo: 1.486,00 € − 1.057,00 € − 440,00 € = −11,00 €. Negativ, also ein Defizit.
+
+### Haushaltsplan und Saldo
+
+Tarek hat 1.047,00 € Einnahmen im Monat. Hier sind die Ausgaben. Ordne sie selbst in Fixkosten und variable Kosten ein und berechne.
+
+| Ausgabe | Betrag pro Monat |
+|---|---|
+| Sonstiges | 100,00 € |
 | Kreditrate | 120,00 € |
-| Kleidung | 150,00 € |
-| Handy und Internet | 45,00 € |
-| Sonstiges | 80,00 € |
-| Deutschlandticket | 63,00 € |
-| Stromabschlag | 70,00 € |
-| Lebensmittel und Drogerie | 940,00 € |
+| Freizeit | 240,00 € |
+| Tanken | 100,00 € |
+| Stromabschlag | 56,00 € |
+| Versicherungen | 20,00 € |
+| Kaltmiete | 420,00 € |
 
-- Summe Fixkosten: **298,00 €**
-- Summe variable Kosten: **1.170,00 €**
-- Saldo: **3,00 €**
-- Der Saldo ist ein …: **Überschuss**
+- Summe Fixkosten: **616,00 €**
+- Summe variable Kosten: **440,00 €**
+- Saldo: **-9,00 €**
+- Der Saldo ist ein …: **Defizit**
 
-**Lösungsweg:** Fixkosten: Stromabschlag, Deutschlandticket, Kreditrate, Handy und Internet = 298,00 €. Variable Kosten: Kleidung, Lebensmittel und Drogerie, Sonstiges = 1.170,00 €. Saldo: 1.471,00 € − 298,00 € − 1.170,00 € = 3,00 €. Positiv, also ein Überschuss.
-
-### Energieanteil in Prozent
-
-Aylin hat 3.210,00 € Einnahmen im Monat und zahlt 91,00 € Stromabschlag und 225,00 € Nebenkosten-Vorauszahlung mit Heizung. Wie viel Prozent der Einnahmen sind das? Runde auf zwei Nachkommastellen.
-
-- Strom und Nebenkosten zusammen: **316,00 €**
-- Anteil an den Einnahmen: **9,84 %**
-
-**Lösungsweg:** Teil: 91,00 € + 225,00 € = 316,00 €. Anteil = Teil : Ganzes × 100 = 316 : 3.210 × 100 = 9,8442 %, gerundet 9,84 %.
+**Lösungsweg:** Fixkosten: Kaltmiete, Versicherungen, Stromabschlag, Kreditrate = 616,00 €. Variable Kosten: Sonstiges, Tanken, Freizeit = 440,00 €. Saldo: 1.047,00 € − 616,00 € − 440,00 € = −9,00 €. Negativ, also ein Defizit.
 
 ### Energieanteil in Prozent
 
-Frau Lehmann hat 1.140,00 € Einnahmen im Monat und zahlt 141,00 € Stromabschlag und 195,00 € Nebenkosten-Vorauszahlung mit Heizung. Wie viel Prozent der Einnahmen sind das? Runde auf zwei Nachkommastellen.
+Jonah hat 2.230,00 € Einnahmen im Monat und zahlt 118,00 € Stromabschlag und 160,00 € Nebenkosten-Vorauszahlung mit Heizung. Wie viel Prozent der Einnahmen sind das? Runde auf zwei Nachkommastellen.
 
-- Strom und Nebenkosten zusammen: **336,00 €**
-- Anteil an den Einnahmen: **29,47 %**
+- Strom und Nebenkosten zusammen: **278,00 €**
+- Anteil an den Einnahmen: **12,47 %**
 
-**Lösungsweg:** Teil: 141,00 € + 195,00 € = 336,00 €. Anteil = Teil : Ganzes × 100 = 336 : 1.140 × 100 = 29,4737 %, gerundet 29,47 %.
+**Lösungsweg:** Teil: 118,00 € + 160,00 € = 278,00 €. Anteil = Teil : Ganzes × 100 = 278 : 2.230 × 100 = 12,4664 %, gerundet 12,47 %.
 
-### Strom sparen
+### Energieanteil in Prozent
 
-Marek will Strom sparen und zahlt 40 ct je kWh. Berechne die Ersparnis. Runde die Ersparnis pro Monat auf Cent.
+Frau Albers hat 1.220,00 € Einnahmen im Monat und zahlt 75,00 € Stromabschlag und 205,00 € Nebenkosten-Vorauszahlung mit Heizung. Wie viel Prozent der Einnahmen sind das? Runde auf zwei Nachkommastellen.
 
-| Maßnahme | eingesparte kWh pro Jahr |
-|---|---|
-| Wäsche bei 30 °C statt 60 °C | 70 kWh |
-| Wäsche auf der Leine trocknen | 270 kWh |
-| Deckel beim Kochen benutzen | 50 kWh |
+- Strom und Nebenkosten zusammen: **280,00 €**
+- Anteil an den Einnahmen: **22,95 %**
 
-- Ersparnis pro Jahr: Wäsche bei 30 °C statt 60 °C: **28,00 €**
-- Ersparnis pro Jahr: Wäsche auf der Leine trocknen: **108,00 €**
-- Ersparnis pro Jahr: Deckel beim Kochen benutzen: **20,00 €**
-- Ersparnis pro Jahr gesamt: **156,00 €**
-- Ersparnis pro Monat: **13,00 €**
-
-**Lösungsweg:** 70 kWh × 0,40 € = 28,00 €. 270 kWh × 0,40 € = 108,00 €. 50 kWh × 0,40 € = 20,00 €. Summe: 156,00 € im Jahr, : 12 = 13,0000 €, gerundet 13,00 € im Monat.
+**Lösungsweg:** Teil: 75,00 € + 205,00 € = 280,00 €. Anteil = Teil : Ganzes × 100 = 280 : 1.220 × 100 = 22,9508 %, gerundet 22,95 %.
 
 ### Strom sparen
 
-Herr Özkan will Strom sparen und zahlt 30 ct je kWh. Berechne die Ersparnis. Runde die Ersparnis pro Monat auf Cent.
+Finn will Strom sparen und zahlt 34 ct je kWh. Berechne die Ersparnis. Runde die Ersparnis pro Monat auf Cent.
 
 | Maßnahme | eingesparte kWh pro Jahr |
 |---|---|
-| Deckel beim Kochen benutzen | 60 kWh |
+| Standby: Geräte ganz ausschalten | 130 kWh |
+| Wäsche bei 30 °C statt 60 °C | 60 kWh |
+| LED-Lampen statt alter Lampen | 30 kWh |
+
+- Ersparnis pro Jahr: Standby: Geräte ganz ausschalten: **44,20 €**
+- Ersparnis pro Jahr: Wäsche bei 30 °C statt 60 °C: **20,40 €**
+- Ersparnis pro Jahr: LED-Lampen statt alter Lampen: **10,20 €**
+- Ersparnis pro Jahr gesamt: **74,80 €**
+- Ersparnis pro Monat: **6,23 €**
+
+**Lösungsweg:** 130 kWh × 0,34 € = 44,20 €. 60 kWh × 0,34 € = 20,40 €. 30 kWh × 0,34 € = 10,20 €. Summe: 74,80 € im Jahr, : 12 = 6,2333 €, gerundet 6,23 € im Monat.
+
+### Strom sparen
+
+Emma will Strom sparen und zahlt 29 ct je kWh. Berechne die Ersparnis. Runde die Ersparnis pro Monat auf Cent.
+
+| Maßnahme | eingesparte kWh pro Jahr |
+|---|---|
 | LED-Lampen statt alter Lampen | 100 kWh |
-| Standby: Geräte ganz ausschalten | 80 kWh |
+| Wäsche bei 30 °C statt 60 °C | 70 kWh |
+| Standby: Geräte ganz ausschalten | 90 kWh |
 
-- Ersparnis pro Jahr: Deckel beim Kochen benutzen: **18,00 €**
-- Ersparnis pro Jahr: LED-Lampen statt alter Lampen: **30,00 €**
-- Ersparnis pro Jahr: Standby: Geräte ganz ausschalten: **24,00 €**
-- Ersparnis pro Jahr gesamt: **72,00 €**
-- Ersparnis pro Monat: **6,00 €**
+- Ersparnis pro Jahr: LED-Lampen statt alter Lampen: **29,00 €**
+- Ersparnis pro Jahr: Wäsche bei 30 °C statt 60 °C: **20,30 €**
+- Ersparnis pro Jahr: Standby: Geräte ganz ausschalten: **26,10 €**
+- Ersparnis pro Jahr gesamt: **75,40 €**
+- Ersparnis pro Monat: **6,28 €**
 
-**Lösungsweg:** 60 kWh × 0,30 € = 18,00 €. 100 kWh × 0,30 € = 30,00 €. 80 kWh × 0,30 € = 24,00 €. Summe: 72,00 € im Jahr, : 12 = 6,0000 €, gerundet 6,00 € im Monat.
+**Lösungsweg:** 100 kWh × 0,29 € = 29,00 €. 70 kWh × 0,29 € = 20,30 €. 90 kWh × 0,29 € = 26,10 €. Summe: 75,40 € im Jahr, : 12 = 6,2833 €, gerundet 6,28 € im Monat.
 
 ### Stromverbrauch eines Geräts
 
-Marek nutzt einen Föhn mit 2.000 Watt. Das Gerät läuft 0,5 Stunden pro Tag an 240 Tagen im Jahr. Der Strom kostet 34 ct je kWh. Berechne.
+Frau Demir nutzt einen Föhn mit 2.000 Watt. Das Gerät läuft 0,5 Stunden pro Tag an 240 Tagen im Jahr. Der Strom kostet 37 ct je kWh. Berechne.
 
 - Stromverbrauch pro Jahr: **240 kWh**
-- Stromkosten pro Jahr: **81,60 €**
+- Stromkosten pro Jahr: **88,80 €**
 
-**Lösungsweg:** 2.000 Watt = 2 kW. Verbrauch: 2 kW × 0,5 h × 240 Tage = 240 kWh. Kosten: 240 kWh × 0,34 € = 81,60 € im Jahr.
+**Lösungsweg:** 2.000 Watt = 2 kW. Verbrauch: 2 kW × 0,5 h × 240 Tage = 240 kWh. Kosten: 240 kWh × 0,37 € = 88,80 € im Jahr.
 
 ### Stromverbrauch eines Geräts
 
-Emma nutzt einen Heizlüfter mit 2.000 Watt. Das Gerät läuft 2 Stunden pro Tag an 40 Tagen im Jahr. Der Strom kostet 37 ct je kWh. Berechne.
+Jonah nutzt einen Föhn mit 1.500 Watt. Das Gerät läuft 0,25 Stunden pro Tag an 240 Tagen im Jahr. Der Strom kostet 38 ct je kWh. Berechne.
 
-- Stromverbrauch pro Jahr: **160 kWh**
-- Stromkosten pro Jahr: **59,20 €**
+- Stromverbrauch pro Jahr: **90 kWh**
+- Stromkosten pro Jahr: **34,20 €**
 
-**Lösungsweg:** 2.000 Watt = 2 kW. Verbrauch: 2 kW × 2 h × 40 Tage = 160 kWh. Kosten: 160 kWh × 0,37 € = 59,20 € im Jahr.
-
-### Heizkosten sparen
-
-Herr Özkan heizt bisher auf 21 °C. Die Heizung kostet 1.950,00 € im Jahr. Jetzt soll die Wohnung 20 °C warm sein. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %. Runde auf Cent.
-
-- Ersparnis in Prozent: **6 %**
-- Ersparnis pro Jahr: **117,00 €**
-- Ersparnis pro Monat: **9,75 €**
-
-**Lösungsweg:** 1 Grad weniger × 6 % = 6 %. 1.950,00 € × 6 % = 117,00 € im Jahr. 117,00 € : 12 = 9,75 € im Monat (Schätzwert nach Faustregel).
+**Lösungsweg:** 1.500 Watt = 1,5 kW. Verbrauch: 1,5 kW × 0,25 h × 240 Tage = 90 kWh. Kosten: 90 kWh × 0,38 € = 34,20 € im Jahr.
 
 ### Heizkosten sparen
 
-Aylin heizt bisher auf 22 °C. Die Heizung kostet 1.100,00 € im Jahr. Jetzt soll die Wohnung 21 °C warm sein. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %. Runde auf Cent.
+Herr Wagner heizt bisher auf 24 °C. Die Heizung kostet 1.650,00 € im Jahr. Jetzt soll die Wohnung 20 °C warm sein. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %. Runde auf Cent.
 
-- Ersparnis in Prozent: **6 %**
-- Ersparnis pro Jahr: **66,00 €**
-- Ersparnis pro Monat: **5,50 €**
+- Ersparnis in Prozent: **24 %**
+- Ersparnis pro Jahr: **396,00 €**
+- Ersparnis pro Monat: **33,00 €**
 
-**Lösungsweg:** 1 Grad weniger × 6 % = 6 %. 1.100,00 € × 6 % = 66,00 € im Jahr. 66,00 € : 12 = 5,50 € im Monat (Schätzwert nach Faustregel).
+**Lösungsweg:** 4 Grad weniger × 6 % = 24 %. 1.650,00 € × 24 % = 396,00 € im Jahr. 396,00 € : 12 = 33,00 € im Monat (Schätzwert nach Faustregel).
+
+### Heizkosten sparen
+
+Frau Albers heizt bisher auf 24 °C. Die Heizung kostet 1.550,00 € im Jahr. Jetzt soll die Wohnung 20 °C warm sein. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %. Runde auf Cent.
+
+- Ersparnis in Prozent: **24 %**
+- Ersparnis pro Jahr: **372,00 €**
+- Ersparnis pro Monat: **31,00 €**
+
+**Lösungsweg:** 4 Grad weniger × 6 % = 24 %. 1.550,00 € × 24 % = 372,00 € im Jahr. 372,00 € : 12 = 31,00 € im Monat (Schätzwert nach Faustregel).

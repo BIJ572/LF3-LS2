@@ -68,9 +68,10 @@
   function prozent(teil, ganz) { return Math.round(teil * 10000 / ganz) / 100; }
   function pz(x) { return String(x.toFixed(2)).replace(".", ",") + " %"; }
   G.monat = function () {
-    var POOL = [["Kfz-Versicherung", 12], ["Kfz-Steuer", 12], ["Haftpflichtversicherung", 12], ["Hausratversicherung", 3], ["Wasser-Abschlag", 3], ["Vereinsbeitrag", 12], ["Zeitschriften-Abo", 3]];
+    // [Name, Teiler, Monatsbetrag min/max in Cent] (Modellwerte, realistische Spannen)
+    var POOL = [["Kfz-Versicherung", 12, 2500, 6000], ["Kfz-Steuer", 12, 1000, 3000], ["Haftpflichtversicherung", 12, 500, 1500], ["Hausratversicherung", 3, 500, 2000], ["Wasser-Abschlag", 3, 1500, 4500], ["Vereinsbeitrag", 12, 800, 2500], ["Zeitschriften-Abo", 3, 500, 1500]];
     var name = wahl(NAMEN), teile = POOL.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 3);
-    var zeilen = teile.map(function (t) { var proMonat = zufall(500, 6000, 50); return { name: t[0], teiler: t[1], betrag: proMonat * t[1], monat: proMonat }; });
+    var zeilen = teile.map(function (t) { var proMonat = zufall(t[2], t[3], 50); return { name: t[0], teiler: t[1], betrag: proMonat * t[1], monat: proMonat }; });
     return { titel: "Auf den Monat umrechnen", format: "rechnen",
       stamm: name + " zahlt einige Ausgaben nicht jeden Monat. Rechne jede Ausgabe auf einen Monat um.",
       tabelle: [["Ausgabe", "Betrag"]].concat(zeilen.map(function (z) { return [z.name, euro(z.betrag) + (z.teiler === 12 ? " einmal im Jahr" : " alle drei Monate")]; })),
@@ -78,11 +79,12 @@
       erklaerung: "Jahresbeträge teilt man durch 12, Beträge für drei Monate durch 3. " + zeilen.map(function (z) { return z.name + ": " + euro(z.betrag) + " : " + z.teiler + " = " + euro(z.monat) + "."; }).join(" ") };
   };
   G.saldo = function () {
-    var FIX = [["Kaltmiete", 450, 1100, 10], ["Nebenkosten-Vorauszahlung", 120, 320, 5], ["Stromabschlag", 45, 160, 1], ["Handy und Internet", 20, 90, 5], ["Versicherungen", 15, 60, 1], ["Kreditrate", 60, 250, 10], ["Deutschlandticket", 63, 63, 1]];
-    var VAR = [["Lebensmittel und Drogerie", 200, 950, 10], ["Kleidung", 30, 180, 10], ["Freizeit", 50, 300, 10], ["Tanken", 60, 200, 10], ["Sonstiges", 30, 200, 10]];
+    var MIETE = ["Kaltmiete", 400, 750, 10];
+    var FIX = [["Nebenkosten-Vorauszahlung", 120, 320, 5], ["Stromabschlag", 45, 160, 1], ["Handy und Internet", 20, 90, 5], ["Versicherungen", 15, 60, 1], ["Kreditrate", 60, 250, 10], ["Deutschlandticket", 63, 63, 1]];
+    var VAR = [["Lebensmittel und Drogerie", 200, 450, 10], ["Kleidung", 30, 180, 10], ["Freizeit", 50, 300, 10], ["Tanken", 60, 200, 10], ["Sonstiges", 30, 200, 10]];
     var name = wahl(NAMEN);
     function ziehe(pool, k) { return pool.slice().sort(function () { return Math.random() - 0.5; }).slice(0, k).map(function (t) { return [t[0], zufall(t[1], t[2], t[3])]; }); }
-    var fix = ziehe(FIX, 4), vari = ziehe(VAR, 3);
+    var fix = ziehe([MIETE], 1).concat(ziehe(FIX, 3)), vari = ziehe(VAR, 3);
     var F = fix.reduce(function (s, x) { return s + x[1]; }, 0), V = vari.reduce(function (s, x) { return s + x[1]; }, 0);
     var E = F + V + zufall(-120, 150, 1); if (E === F + V) E += 7;
     var saldo = E - F - V;
@@ -96,7 +98,7 @@
         ". Saldo: " + euro(E * 100) + " − " + euro(F * 100) + " − " + euro(V * 100) + " = " + euro(saldo * 100) + (saldo > 0 ? ". Positiv, also ein Überschuss." : ". Negativ, also ein Defizit.") };
   };
   G.anteil = function () {
-    var name = wahl(NAMEN), E = zufall(1100, 4200, 10), s = zufall(45, 160), nk = zufall(120, 320, 5), t = s + nk, a = prozent(t, E);
+    var name = wahl(NAMEN), E = zufall(1100, 4200, 10), klein = E < 1800, s = zufall(45, klein ? 90 : 160), nk = zufall(120, klein ? 220 : 320, 5), t = s + nk, a = prozent(t, E);
     return { titel: "Energieanteil in Prozent", format: "rechnen",
       stamm: name + " hat " + euro(E * 100) + " Einnahmen im Monat und zahlt " + euro(s * 100) + " Stromabschlag und " + euro(nk * 100) + " Nebenkosten-Vorauszahlung mit Heizung. Wie viel Prozent der Einnahmen sind das? Runde auf zwei Nachkommastellen.",
       felder: [feld("Strom und Nebenkosten zusammen", t), feld("Anteil an den Einnahmen", a, "%")],
@@ -113,8 +115,10 @@
       erklaerung: m.map(function (x, i) { return x[1] + " kWh × " + ctEuro(ap) + " = " + euro(ers[i]) + "."; }).join(" ") + " Summe: " + euro(sum) + " im Jahr, : 12 = " + String((sum / 1200).toFixed(4)).replace(".", ",") + " €, gerundet " + euro(mon) + " im Monat." };
   };
   G.geraet = function () {
-    var GER = [["einen Föhn", [1500, 2000], [0.5]], ["einen Heizlüfter", [2000], [1, 2]], ["einen Backofen", [2500], [1]], ["einen Wäschetrockner", [2000, 2500], [1, 1.5, 2]], ["ein Klimagerät", [1000, 1200], [2, 3]]];
-    var name = wahl(NAMEN), g = wahl(GER), w = wahl(g[1]), h = wahl(g[2]), tage = zufall(1, 12) * 20, ap = zufall(28, 40);
+    // [Gerät, Watt, Stunden pro Tag, Tage pro Jahr min/max/Schritt] (Modellwerte; Schritte so gewählt, dass die kWh ganzzahlig sind)
+    var GER = [["einen Föhn", [1500, 2000], [0.25, 0.5], [120, 240, 40]], ["einen Heizlüfter", [2000], [0.5, 1, 1.5, 2], [60, 180, 20]], ["einen Backofen", [2500], [0.5, 1, 1.5], [80, 200, 20]],
+      ["einen Wäschetrockner", [2000, 2500], [1.5, 2, 2.5], [60, 140, 20]], ["ein Klimagerät", [1000, 1200], [1, 2, 3], [20, 60, 20]]];
+    var name = wahl(NAMEN), g = wahl(GER), w = wahl(g[1]), h = wahl(g[2]), tage = zufall(g[3][0], g[3][1], g[3][2]), ap = zufall(28, 40);
     var kwh = w * h * tage / 1000, kost = kwh * ap;
     var hT = String(h).replace(".", ",");
     return { titel: "Stromverbrauch eines Geräts", format: "rechnen",

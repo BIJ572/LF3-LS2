@@ -5,7 +5,7 @@
  "kurzErklaert": [
   "Personenbezogene Daten sind alle Angaben, die zu einer bestimmten Person gehören oder mit denen man herausfinden kann, wer gemeint ist, zum Beispiel Name, Adresse, E-Mail-Adresse oder Zählernummer. Besonders geschützt sind Angaben zu Gesundheit, Religion, politischer Meinung, Gewerkschaft, Herkunft und sexueller Orientierung. Die IBAN gehört nicht dazu, sollte aber trotzdem gut geschützt werden [1][2].",
   "Ein Unternehmen darf Daten nur mit einem erlaubten Grund nutzen: wegen eines Vertrags, wegen eines Gesetzes oder mit einer Einwilligung. Die Einwilligung muss aktiv erteilt werden; ein vorher gesetztes Häkchen zählt nicht. Man kann sie jederzeit widerrufen. Außerdem gilt Datensparsamkeit. Man hat das Recht auf kostenlose Auskunft (in der Regel innerhalb eines Monats), auf Löschung (Rechnungen müssen aber mehrere Jahre aufbewahrt werden) und auf Widerspruch gegen Werbung [1][2].",
-  "Werbeanrufe sind nur mit vorheriger ausdrücklicher Einwilligung erlaubt. Zählernummer, Stromrechnung und IBAN gibt man nie an Unbekannte am Telefon oder an der Haustür, sonst droht ein untergeschobener Vertrag. Ein Stromvertrag außerhalb der Grundversorgung braucht Textform, und man kann ihn in der Regel 14 Tage lang widerrufen. Phishing erkennt man an Zeitdruck, fremden Links, allgemeiner Anrede und Fragen nach Passwörtern [3][4]."
+  "Werbeanrufe sind nur mit vorheriger ausdrücklicher Einwilligung erlaubt. Zählernummer, Stromrechnung und IBAN gibt man nie an Unbekannte am Telefon oder an der Haustür, sonst droht ein untergeschobener Vertrag. Ein Stromvertrag außerhalb der Grundversorgung braucht Textform. Wurde ein Vertrag am Telefon, im Internet oder an der Haustür geschlossen, kann man ihn in der Regel 14 Tage lang widerrufen. Phishing erkennt man an Zeitdruck, fremden Links, allgemeiner Anrede und Fragen nach Passwörtern [3][4]."
  ],
  "quellen": [
   "[1] Datenschutz-Grundverordnung (DSGVO)",
@@ -120,11 +120,11 @@
      "richtig": false
     },
     {
-     "text": "Die Einwilligung gilt nur für Anrufe, aber nicht für E-Mails.",
+     "text": "Die Einwilligung gilt nicht, weil man sie nur auf Papier geben kann.",
      "richtig": false
     }
    ],
-   "erklaerung": "Eine Einwilligung muss aktiv erteilt werden. Ein Häkchen, das schon vorher gesetzt ist, zählt nicht. Emma hat also nicht wirksam eingewilligt.",
+   "erklaerung": "Eine Einwilligung muss aktiv erteilt werden. Ein Häkchen, das schon vorher gesetzt ist, zählt nicht. Emma hat also nicht wirksam eingewilligt. Eine aktive Einwilligung im Online-Formular wäre dagegen gültig.",
    "fundstelle": "AB 26, Infotext, Absatz 3"
   },
   {
@@ -140,7 +140,7 @@
      "richtig": false
     },
     {
-     "text": "erlaubt, weil Finn jederzeit auflegen kann",
+     "text": "nicht erlaubt, weil Werbeanrufe immer verboten sind",
      "richtig": false
     },
     {
@@ -152,7 +152,7 @@
      "richtig": false
     }
    ],
-   "erklaerung": "Werbeanrufe sind bei Verbraucherinnen und Verbrauchern nur erlaubt, wenn sie vorher ausdrücklich eingewilligt haben. Finn hat das nie getan.",
+   "erklaerung": "Werbeanrufe sind bei Verbraucherinnen und Verbrauchern nur erlaubt, wenn sie vorher ausdrücklich eingewilligt haben. Sie sind also nicht immer verboten. Finn hat aber nie eingewilligt.",
    "fundstelle": "AB 27, Infotext, Absatz 1"
   },
   {
@@ -189,7 +189,7 @@
    "afb": "II",
    "format": "sc",
    "punkte": 1,
-   "stamm": "Herr Özkan sagt am Telefon „Ja“ zu einem neuen Stromvertrag. Es ist kein Grundversorgungsvertrag. Danach bekommt er nichts per E-Mail oder Brief. Was gilt nach dem Infotext?",
+   "stamm": "Herr Özkan sagt am Telefon „Ja“ zu einem neuen Stromvertrag. Es ist kein Grundversorgungsvertrag. Danach bekommt er nichts per E-Mail oder Brief. Was gilt?",
    "optionen": [
     {
      "text": "Durch das „Ja“ am Telefon ist der Vertrag wirksam.",
@@ -200,7 +200,7 @@
      "richtig": false
     },
     {
-     "text": "Der Vertrag gilt erst einmal für die ersten zwölf Monate.",
+     "text": "Er kann nicht widerrufen, weil er „Ja“ gesagt hat.",
      "richtig": false
     },
     {
@@ -313,6 +313,10 @@
     },
     {
      "text": "nur das Passwort für sein E-Mail-Konto ändern",
+     "richtig": false
+    },
+    {
+     "text": "den Browserverlauf löschen und dann abwarten",
      "richtig": false
     }
    ],

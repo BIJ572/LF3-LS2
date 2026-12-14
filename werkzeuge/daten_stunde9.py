@@ -98,7 +98,7 @@ rechnen("S9-11", "klausur", "II",
 von, bis, hk = 24, 20, 1500
 pz = (von - bis) * 6; ej = eur(hk * pz / 100); em = eur(ej / 12)
 rechnen("S9-12", "klausur", "II",
-   f"Familie Demir heizt ihre Wohnung bisher auf {von} °C. Die Heizung kostet {f(hk)} im Jahr (Modellwert). Jetzt will sie auf {bis} °C heizen. Nutze die Faustregel aus dem Infotext.",
+   f"Familie Demir heizt ihre Wohnung bisher auf {von} °C. Die Heizung kostet {f(hk)} im Jahr (Modellwert). Jetzt will sie auf {bis} °C heizen. Nutze die Faustregel: Jedes Grad weniger spart etwa 6 %.",
    [feld("Ersparnis in Prozent", pz, "%", 0), feld("Ersparnis pro Jahr", ej), feld("Ersparnis pro Monat", em)],
    f"{von - bis} Grad weniger × 6 % = {pz} %. {f(hk)} × {pz} % = {f(ej)} im Jahr. {f(ej)} : 12 = {f(em)} im Monat. Die 6 % sind eine Faustregel, das Ergebnis ist ein Schätzwert.",
    "AB 30, Infotext Absatz 2; AB 30, Aufgabe 3")
@@ -186,7 +186,7 @@ S.speichern(9, titel="Haushaltsrechnung",
   kurzErklaert=[
     "Ein Haushaltsplan zeigt alle Einnahmen und Ausgaben eines Monats. Lohn und Gehalt sind Erwerbseinkommen, Geld vom Staat ohne Gegenleistung wie das Kindergeld (2026: 259 € pro Kind und Monat) ist Transfereinkommen. Fixkosten sind jeden Monat gleich und meist durch Verträge festgelegt, zum Beispiel Miete oder Stromabschlag. Variable Kosten schwanken, zum Beispiel Lebensmittel oder Freizeit. Ausgaben, die man nur jährlich zahlt, teilt man durch 12, solche für drei Monate durch 3 [1][2].",
     "Einnahmen minus alle Ausgaben ergibt den Saldo. Ist er positiv, ist es ein Überschuss (auch Puffer genannt), ist er negativ, ein Defizit. Wie stark Energiekosten belasten, zeigt ihr Anteil an den Einnahmen: Teil : Ganzes × 100. Mieter zahlen die Heizung oft als Vorauszahlung über die Nebenkosten; der Vermieter rechnet einmal im Jahr ab und darf die Vorauszahlung danach in Textform anpassen [1][3].",
-    "Wer ein Defizit hat, prüft zuerst seine Verträge und spart dann Energie: Eingesparte kWh mal Arbeitspreis ergibt die Ersparnis, Leistung in kW mal Stunden ergibt kWh. Beim Heizen gilt als Faustregel: Jedes Grad weniger spart etwa 6 % Heizenergie; im Wohnzimmer reichen 20 °C, und man lüftet mit weit offenem Fenster statt dauerhaft gekippt. Den Abschlag einfach zu senken hilft nicht. Reicht das Geld nicht, kann man nach Raten fragen, Wohngeld prüfen lassen und sich beraten lassen [1][4]."],
+    "Wer ein Defizit hat, prüft zuerst seine Verträge und spart dann Energie: Eingesparte kWh mal Arbeitspreis ergibt die Ersparnis, Leistung in kW mal Stunden ergibt kWh. Beim Heizen gilt als Faustregel: Jedes Grad weniger spart etwa 6 % Heizenergie; im Wohnzimmer reichen 20 °C, und man lüftet kurz mit weit offenem Fenster, statt es dauerhaft zu kippen. Den Abschlag einfach zu senken hilft nicht. Reicht das Geld nicht, kann man nach Raten fragen, Wohngeld prüfen lassen und sich beraten lassen [1][4]."],
   quellen=["[1] Verbraucherzentrale: Check dein Budget; Energiekosten im Griff (verbraucherzentrale.de)", "[2] Bundesfamilienministerium: Kindergeld (familienportal.de)",
            "[3] Bürgerliches Gesetzbuch, Regeln zu Nebenkosten (gesetze-im-internet.de/bgb)", "[4] Umweltbundesamt: Heizen, Raumtemperatur (umweltbundesamt.de)"],
   hinweis="Alle Namen sind erfunden. Alle Beträge sind Modellwerte. Die 6-%-Regel ist eine Faustregel.")
