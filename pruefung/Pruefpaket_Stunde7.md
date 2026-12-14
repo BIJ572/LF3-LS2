@@ -418,116 +418,116 @@ Frau Demir verbraucht 2.200 kWh im Jahr. Ihr Arbeitspreis steigt von 29 ct auf 3
 
 ## Rechentrainer (Zufallszahlen)
 
-Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen in diesen Grenzen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler): Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct. Jahresabrechnung: Der alte Abschlag beruht auf einer Schätzung, die 200–700 kWh vom wirklichen Verbrauch abweicht, daher gibt es immer eine Nachzahlung oder ein Guthaben (nie 0 €). Pakettarif: 1.500–4.000 kWh, effektiv 28–36 ct je kWh im Paket, Verbrauch weicht 100–600 kWh von der Paketmenge ab (nie gleich), Mehrverbrauch 40–52 ct. Bonus 50–200 €, höchstens 25 % der Jahreskosten. Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:
+Der Rechentrainer erzeugt Aufgaben mit zufälligen Zahlen und rechnet die Lösung selbst (in Cent, ohne Rundungsfehler). Grenzen: Verbrauch 1.000–5.200 kWh, Grundpreis 6,00–16,00 € pro Monat, Arbeitspreis 26–40 ct. Jahresabrechnung: Der alte Abschlag beruht auf einer Schätzung, die 200–700 kWh vom wirklichen Verbrauch abweicht, daher gibt es immer eine Nachzahlung oder ein Guthaben (nie 0 €). Pakettarif: 1.500–4.000 kWh, effektiv 28–36 ct je kWh im Paket, Verbrauch weicht 100–600 kWh von der Paketmenge ab (nie gleich), Mehrverbrauch 40–52 ct. Bonus 50–200 €, höchstens 25 % der Jahreskosten. Preiserhöhung 2–8 ct. Hier je zwei Beispiele, die der Trainer erzeugt hat:
 
 ### Jahreskosten und Abschlag
 
-Herr Wagner verbraucht 4.050 kWh Strom im Jahr. Tarif: Grundpreis 16,00 € pro Monat, Arbeitspreis 32 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
+Frau Demir verbraucht 3.200 kWh Strom im Jahr. Tarif: Grundpreis 13,00 € pro Monat, Arbeitspreis 38 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
 
-- Grundpreis pro Jahr: **192,00 €**
-- Verbrauchskosten: **1.296,00 €**
-- Jahreskosten: **1.488,00 €**
-- Abschlag pro Monat: **124 €**
+- Grundpreis pro Jahr: **156,00 €**
+- Verbrauchskosten: **1.216,00 €**
+- Jahreskosten: **1.372,00 €**
+- Abschlag pro Monat: **115 €**
 
-**Lösungsweg:** Grundpreis: 12 × 16,00 € = 192,00 €. Verbrauch: 4.050 kWh × 0,32 € = 1.296,00 €. Jahreskosten: 192,00 € + 1.296,00 € = 1.488,00 €. Abschlag: 1.488,00 € : 12 = 124,00 €, glatt, nichts aufzurunden.
+**Lösungsweg:** Grundpreis: 12 × 13,00 € = 156,00 €. Verbrauch: 3.200 kWh × 0,38 € = 1.216,00 €. Jahreskosten: 156,00 € + 1.216,00 € = 1.372,00 €. Abschlag: 1.372,00 € : 12 = 114,33 €, aufgerundet 115 €.
 
 ### Jahreskosten und Abschlag
 
-Marek verbraucht 3.800 kWh Strom im Jahr. Tarif: Grundpreis 9,00 € pro Monat, Arbeitspreis 39 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
+Herr Özkan verbraucht 2.700 kWh Strom im Jahr. Tarif: Grundpreis 13,00 € pro Monat, Arbeitspreis 33 ct je kWh. Berechne. Runde den Abschlag auf volle Euro auf.
 
-- Grundpreis pro Jahr: **108,00 €**
-- Verbrauchskosten: **1.482,00 €**
-- Jahreskosten: **1.590,00 €**
-- Abschlag pro Monat: **133 €**
+- Grundpreis pro Jahr: **156,00 €**
+- Verbrauchskosten: **891,00 €**
+- Jahreskosten: **1.047,00 €**
+- Abschlag pro Monat: **88 €**
 
-**Lösungsweg:** Grundpreis: 12 × 9,00 € = 108,00 €. Verbrauch: 3.800 kWh × 0,39 € = 1.482,00 €. Jahreskosten: 108,00 € + 1.482,00 € = 1.590,00 €. Abschlag: 1.590,00 € : 12 = 132,50 €, aufgerundet 133 €.
-
-### Jahresabrechnung
-
-Jahresabrechnung von Aylin. Es wurde jeden Monat ein Abschlag von 157 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
-
-| Angabe | Wert |
-|---|---|
-| Zählerstand alt | 39.111 kWh |
-| Zählerstand neu | 43.011 kWh |
-| Tarif | Grundpreis 12,00 € pro Monat, Arbeitspreis 38 ct je kWh |
-
-- Verbrauch im Jahr: **3.900 kWh**
-- Wirkliche Jahreskosten: **1.626,00 €**
-- Gezahlte Abschläge im Jahr: **1.884,00 €**
-- Ergebnis der Abrechnung: **Guthaben**
-- Betrag: **258,00 €**
-- Neuer Abschlag pro Monat: **136 €**
-
-**Lösungsweg:** Verbrauch: 43.011 − 39.111 = 3.900 kWh. Kosten: 12 × 12,00 € + 3.900 kWh × 0,38 € = 1.626,00 €. Gezahlt: 12 × 157,00 € = 1.884,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.884,00 € − 1.626,00 € = 258,00 €. Neuer Abschlag: 1.626,00 € : 12 = 135,50 €, aufgerundet 136 €.
+**Lösungsweg:** Grundpreis: 12 × 13,00 € = 156,00 €. Verbrauch: 2.700 kWh × 0,33 € = 891,00 €. Jahreskosten: 156,00 € + 891,00 € = 1.047,00 €. Abschlag: 1.047,00 € : 12 = 87,25 €, aufgerundet 88 €.
 
 ### Jahresabrechnung
 
-Jahresabrechnung von Finn. Es wurde jeden Monat ein Abschlag von 134 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
+Jahresabrechnung von Tarek. Es wurde jeden Monat ein Abschlag von 154 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
 
 | Angabe | Wert |
 |---|---|
-| Zählerstand alt | 23.889 kWh |
-| Zählerstand neu | 28.189 kWh |
-| Tarif | Grundpreis 14,00 € pro Monat, Arbeitspreis 32 ct je kWh |
+| Zählerstand alt | 56.589 kWh |
+| Zählerstand neu | 60.569 kWh |
+| Tarif | Grundpreis 10,50 € pro Monat, Arbeitspreis 40 ct je kWh |
 
-- Verbrauch im Jahr: **4.300 kWh**
-- Wirkliche Jahreskosten: **1.544,00 €**
-- Gezahlte Abschläge im Jahr: **1.608,00 €**
+- Verbrauch im Jahr: **3.980 kWh**
+- Wirkliche Jahreskosten: **1.718,00 €**
+- Gezahlte Abschläge im Jahr: **1.848,00 €**
 - Ergebnis der Abrechnung: **Guthaben**
-- Betrag: **64,00 €**
-- Neuer Abschlag pro Monat: **129 €**
+- Betrag: **130,00 €**
+- Neuer Abschlag pro Monat: **144 €**
 
-**Lösungsweg:** Verbrauch: 28.189 − 23.889 = 4.300 kWh. Kosten: 12 × 14,00 € + 4.300 kWh × 0,32 € = 1.544,00 €. Gezahlt: 12 × 134,00 € = 1.608,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.608,00 € − 1.544,00 € = 64,00 €. Neuer Abschlag: 1.544,00 € : 12 = 128,67 €, aufgerundet 129 €.
+**Lösungsweg:** Verbrauch: 60.569 − 56.589 = 3.980 kWh. Kosten: 12 × 10,50 € + 3.980 kWh × 0,40 € = 1.718,00 €. Gezahlt: 12 × 154,00 € = 1.848,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 1.848,00 € − 1.718,00 € = 130,00 €. Neuer Abschlag: 1.718,00 € : 12 = 143,17 €, aufgerundet 144 €.
+
+### Jahresabrechnung
+
+Jahresabrechnung von Frau Demir. Es wurde jeden Monat ein Abschlag von 67 € gezahlt. Berechne. Runde den neuen Abschlag auf volle Euro auf.
+
+| Angabe | Wert |
+|---|---|
+| Zählerstand alt | 54.972 kWh |
+| Zählerstand neu | 56.552 kWh |
+| Tarif | Grundpreis 9,50 € pro Monat, Arbeitspreis 30 ct je kWh |
+
+- Verbrauch im Jahr: **1.580 kWh**
+- Wirkliche Jahreskosten: **588,00 €**
+- Gezahlte Abschläge im Jahr: **804,00 €**
+- Ergebnis der Abrechnung: **Guthaben**
+- Betrag: **216,00 €**
+- Neuer Abschlag pro Monat: **49 €**
+
+**Lösungsweg:** Verbrauch: 56.552 − 54.972 = 1.580 kWh. Kosten: 12 × 9,50 € + 1.580 kWh × 0,30 € = 588,00 €. Gezahlt: 12 × 67,00 € = 804,00 €. Die Abschläge sind höher als die Kosten, also Guthaben: 804,00 € − 588,00 € = 216,00 €. Neuer Abschlag: 588,00 € : 12 = 49,00 €, glatt, nichts aufzurunden.
 
 ### Neukundenbonus über zwei Jahre
 
-Frau Demir verbraucht 2.000 kWh im Jahr. Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 30 ct je kWh, Neukundenbonus 110,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
+Lara verbraucht 3.500 kWh im Jahr. Tarif: Grundpreis 12,50 € pro Monat, Arbeitspreis 37 ct je kWh, Neukundenbonus 100,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
 
-- Kosten 1. Jahr: **640,00 €**
-- Kosten 2. Jahr: **750,00 €**
-- Kosten für beide Jahre zusammen: **1.390,00 €**
+- Kosten 1. Jahr: **1.345,00 €**
+- Kosten 2. Jahr: **1.445,00 €**
+- Kosten für beide Jahre zusammen: **2.790,00 €**
 
-**Lösungsweg:** Ohne Bonus: 12 × 12,50 € + 2.000 kWh × 0,30 € = 750,00 €. 1. Jahr: 750,00 € − 110,00 € = 640,00 €. 2. Jahr: 750,00 €. Zusammen: 1.390,00 €.
+**Lösungsweg:** Ohne Bonus: 12 × 12,50 € + 3.500 kWh × 0,37 € = 1.445,00 €. 1. Jahr: 1.445,00 € − 100,00 € = 1.345,00 €. 2. Jahr: 1.445,00 €. Zusammen: 2.790,00 €.
 
 ### Neukundenbonus über zwei Jahre
 
-Herr Wagner verbraucht 2.900 kWh im Jahr. Tarif: Grundpreis 8,00 € pro Monat, Arbeitspreis 36 ct je kWh, Neukundenbonus 100,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
+Frau Albers verbraucht 3.000 kWh im Jahr. Tarif: Grundpreis 7,00 € pro Monat, Arbeitspreis 32 ct je kWh, Neukundenbonus 60,00 € nur im ersten Jahr. Berechne die Kosten. Im zweiten Jahr gelten die gleichen Preise.
 
-- Kosten 1. Jahr: **1.040,00 €**
-- Kosten 2. Jahr: **1.140,00 €**
-- Kosten für beide Jahre zusammen: **2.180,00 €**
+- Kosten 1. Jahr: **984,00 €**
+- Kosten 2. Jahr: **1.044,00 €**
+- Kosten für beide Jahre zusammen: **2.028,00 €**
 
-**Lösungsweg:** Ohne Bonus: 12 × 8,00 € + 2.900 kWh × 0,36 € = 1.140,00 €. 1. Jahr: 1.140,00 € − 100,00 € = 1.040,00 €. 2. Jahr: 1.140,00 €. Zusammen: 2.180,00 €.
-
-### Pakettarif
-
-Lara hat einen Pakettarif: 1.064,00 € für 3.800 kWh im Jahr. Jede weitere kWh kostet 41 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 4.300 kWh. Wie viel kostet der Strom im Jahr?
-
-- Kosten im Jahr: **1.269,00 €**
-
-**Lösungsweg:** 500 kWh mehr als im Paket. 1.064,00 € + 500 kWh × 0,41 € = 1.269,00 €.
+**Lösungsweg:** Ohne Bonus: 12 × 7,00 € + 3.000 kWh × 0,32 € = 1.044,00 €. 1. Jahr: 1.044,00 € − 60,00 € = 984,00 €. 2. Jahr: 1.044,00 €. Zusammen: 2.028,00 €.
 
 ### Pakettarif
 
-Nico hat einen Pakettarif: 592,00 € für 1.900 kWh im Jahr. Jede weitere kWh kostet 40 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 2.100 kWh. Wie viel kostet der Strom im Jahr?
+Finn hat einen Pakettarif: 648,00 € für 2.100 kWh im Jahr. Jede weitere kWh kostet 40 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 2.400 kWh. Wie viel kostet der Strom im Jahr?
 
-- Kosten im Jahr: **672,00 €**
+- Kosten im Jahr: **768,00 €**
 
-**Lösungsweg:** 200 kWh mehr als im Paket. 592,00 € + 200 kWh × 0,40 € = 672,00 €.
+**Lösungsweg:** 300 kWh mehr als im Paket. 648,00 € + 300 kWh × 0,40 € = 768,00 €.
+
+### Pakettarif
+
+Frau Lehmann hat einen Pakettarif: 742,00 € für 2.400 kWh im Jahr. Jede weitere kWh kostet 42 ct. Wer weniger verbraucht, bekommt nichts zurück. Verbrauch: 2.100 kWh. Wie viel kostet der Strom im Jahr?
+
+- Kosten im Jahr: **742,00 €**
+
+**Lösungsweg:** Der Verbrauch liegt unter der Paketmenge. Es gibt nichts zurück, die Kosten bleiben 742,00 €.
 
 ### Preiserhöhung
 
-Marek verbraucht 1.400 kWh im Jahr. Der Arbeitspreis steigt von 31 ct auf 36 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Marek im Jahr mehr bezahlen?
+Frau Lehmann verbraucht 3.300 kWh im Jahr. Der Arbeitspreis steigt von 29 ct auf 37 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Frau Lehmann im Jahr mehr bezahlen?
 
-- Mehrkosten pro Jahr: **70,00 €**
+- Mehrkosten pro Jahr: **264,00 €**
 
-**Lösungsweg:** Der Preis steigt um 5 ct je kWh. 1.400 kWh × 0,05 € = 70,00 € mehr im Jahr.
+**Lösungsweg:** Der Preis steigt um 8 ct je kWh. 3.300 kWh × 0,08 € = 264,00 € mehr im Jahr.
 
 ### Preiserhöhung
 
-Kemal verbraucht 3.400 kWh im Jahr. Der Arbeitspreis steigt von 34 ct auf 38 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Kemal im Jahr mehr bezahlen?
+Frau Demir verbraucht 1.200 kWh im Jahr. Der Arbeitspreis steigt von 30 ct auf 36 ct je kWh. Der Grundpreis bleibt gleich. Wie viel muss Frau Demir im Jahr mehr bezahlen?
 
-- Mehrkosten pro Jahr: **136,00 €**
+- Mehrkosten pro Jahr: **72,00 €**
 
-**Lösungsweg:** Der Preis steigt um 4 ct je kWh. 3.400 kWh × 0,04 € = 136,00 € mehr im Jahr.
+**Lösungsweg:** Der Preis steigt um 6 ct je kWh. 1.200 kWh × 0,06 € = 72,00 € mehr im Jahr.

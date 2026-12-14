@@ -3,7 +3,10 @@
 import { chromium } from "playwright";
 import fs from "fs";
 const port = process.argv[2] || 8765, base = `http://localhost:${port}/`;
-const daten = JSON.parse(fs.readFileSync(new URL("../daten/stunde7.json", import.meta.url)));
+const ORDNER = process.env.DATEN || new URL("../daten/", import.meta.url).pathname;
+const STUNDEN = [7, 8, 9];
+const alle = STUNDEN.map(n => JSON.parse(fs.readFileSync(ORDNER + `stunde${n}.json`)));
+const daten = { aufgaben: alle.flatMap(d => d.aufgaben) };
 const fmt = (x, nk) => { const [a, b] = Number(x).toFixed(nk).split("."); return a.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (b ? "," + b : ""); };
 const browser = await chromium.launch({ executablePath: "/usr/bin/google-chrome" });
 const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -20,8 +23,7 @@ async function loese(a, richtig) {
 }
 await page.goto(base); await page.waitForSelector(".kachel");
 await page.screenshot({ path: "/tmp/shot_start.png", fullPage: true });
-await page.goto(base + "#/stunde/7"); await page.waitForSelector(".liste");
-await page.screenshot({ path: "/tmp/shot_stunde7.png", fullPage: true });
+for (const n of STUNDEN) { await page.goto(base + "#/stunde/" + n); await page.waitForSelector(".liste"); await page.screenshot({ path: `/tmp/shot_stunde${n}.png`, fullPage: true }); }
 for (const a of daten.aufgaben) {
   await page.goto(base + "#/aufgabe/" + a.id); await page.waitForSelector("#pruefen");
   const t = await loese(a, true);
@@ -36,21 +38,23 @@ await page.goto(base + "#/aufgabe/S7-25"); await page.waitForSelector("#pruefen"
 await page.screenshot({ path: "/tmp/shot_rechnen_loesung.png", fullPage: true });
 await page.goto(base + "#/aufgabe/S7-22"); await page.waitForSelector("#pruefen");
 await page.screenshot({ path: "/tmp/shot_kprim.png", fullPage: true });
-await page.goto(base + "#/stunde/7"); await page.waitForSelector(".liste");
-const stand = await page.textContent(".karte"); if (!stand.includes(`${daten.aufgaben.length} von ${daten.aufgaben.length}`)) fehler.push("Fortschritt: " + stand);
+for (const d of alle) { await page.goto(base + "#/stunde/" + d.stunde); await page.waitForSelector(".liste");
+  const stand = await page.textContent(".karte"); if (!stand.includes(`${d.aufgaben.length} von ${d.aufgaben.length}`)) fehler.push("Fortschritt: " + stand); }
 // Trainer
 await page.addInitScript(() => { const iv = setInterval(() => { if (window.TRAINER && !window.TRAINER._w) { const o = window.TRAINER.neu; window.TRAINER.neu = k => (window.__last = o(k)); window.TRAINER._w = 1; clearInterval(iv); } }, 1); });
-for (const key of ["jahreskosten", "abrechnung", "bonus", "paket", "preiserhoehung"]) {
-  await page.goto(base + "#/"); await page.reload(); await page.goto(base + "#/trainer/7/" + key); await page.waitForSelector("#pruefen");
+const TR = [[7, "jahreskosten"], [7, "abrechnung"], [7, "bonus"], [7, "paket"], [7, "preiserhoehung"], [9, "monat"], [9, "saldo"], [9, "anteil"], [9, "sparen"], [9, "geraet"], [9, "heizen"]];
+for (const [tn, key] of TR) {
+  await page.goto(base + "#/"); await page.reload(); await page.goto(base + `#/trainer/${tn}/` + key); await page.waitForSelector("#pruefen");
   for (let r = 0; r < 10; r++) {
     const a = await page.evaluate(() => window.__last);
     const t = await loese(a, true); if (!t.startsWith("Richtig!")) fehler.push(`Trainer ${key}: ${t} ${JSON.stringify(a.felder)}`);
     await page.click("#neu"); await page.waitForSelector("#pruefen:not([disabled])");
   }
 }
-await page.goto(base + "#/trainer/7/abrechnung"); await page.waitForSelector("#pruefen");
+await page.goto(base + "#/trainer/alle"); await page.waitForSelector(".kachel"); await page.screenshot({ path: "/tmp/shot_trainer_alle.png", fullPage: true });
+await page.goto(base + "#/trainer/9/saldo"); await page.waitForSelector("#pruefen");
 await page.screenshot({ path: "/tmp/shot_trainer.png", fullPage: true });
 await page.click("#schrift"); await page.screenshot({ path: "/tmp/shot_gross.png" });
 await browser.close();
-console.log(fehler.length ? "FEHLER:\n" + fehler.join("\n") : "Alle Tests bestanden (" + daten.aufgaben.length + " Aufgaben, 50 Trainer-Runden).");
+console.log(fehler.length ? "FEHLER:\n" + fehler.join("\n") : "Alle Tests bestanden (" + daten.aufgaben.length + " Aufgaben, " + TR.length * 10 + " Trainer-Runden).");
 process.exit(fehler.length ? 1 : 0);
