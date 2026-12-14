@@ -55,6 +55,33 @@ await page.goto(base + "#/trainer/alle"); await page.waitForSelector(".kachel");
 await page.goto(base + "#/trainer/9/saldo"); await page.waitForSelector("#pruefen");
 await page.screenshot({ path: "/tmp/shot_trainer.png", fullPage: true });
 await page.click("#schrift"); await page.screenshot({ path: "/tmp/shot_gross.png" });
+// Probeklausur: einmal leer, einmal alles richtig, einmal mit genau einem Fehler abgeben
+async function probe(modus) {
+  await page.goto(base + "#/"); await page.goto(base + "#/probeklausur"); await page.waitForSelector("#los"); await page.click("#los"); await page.waitForSelector("#abgeben");
+  const liste = await page.evaluate(() => document.querySelector("#inhalt")._probe);
+  const max = liste.reduce((s, a) => s + (a.format === "rechnen" ? a.felder.length : a.format === "sc" ? 1 : 2), 0);
+  if (liste.length !== 20) fehler.push("Probeklausur: " + liste.length + " Aufgaben");
+  const ids = liste.filter(a => a.id !== "Rechnen").map(a => a.id); if (new Set(ids).size !== ids.length) fehler.push("Probeklausur: doppelte Aufgabe");
+  if (modus !== "leer") for (let n = 0; n < liste.length; n++) { const a = liste[n], q = "#pk" + n + " ", falsch = modus === "einfehler" && n === 0;
+    if (a.format === "sc") { const i = a.optionen.findIndex(o => o.richtig === !falsch); await page.check(q + 'input[name=sc][value="' + i + '"]'); }
+    if (a.format === "kprim") for (let i = 0; i < 4; i++) await page.check(q + "input[name=k" + i + '][value="' + (a.aussagen[i].richtig ? 1 : 0) + '"]');
+    if (a.format === "zuordnen") for (let i = 0; i < a.elemente.length; i++) await page.selectOption(q + "select[name=z" + i + "]", String(a.elemente[i].gruppe));
+    if (a.format === "rechnen") for (let i = 0; i < a.felder.length; i++) { const f = a.felder[i], sel = "#p" + n + "f" + i;
+      if (f.typ) await page.selectOption(sel, String(f.loesung)); else await page.fill(sel, fmt(f.loesung, f.nachkomma)); } }
+  await page.click("#abgeben");
+  if (modus === "leer") { if (!(await page.textContent("#offen")).includes("Aufgabe 1,")) fehler.push("Probeklausur: Hinweis offene Aufgaben fehlt"); await page.click("#abgeben"); }
+  await page.waitForSelector("#ergebnis"); const t = await page.textContent("#ergebnis");
+  const soll = modus === "leer" ? 0 : modus === "alles" ? max : max - 1;
+  if (!t.includes(soll + " von " + max + " Punkten")) fehler.push("Probeklausur " + modus + ": erwartet " + soll + "/" + max + ", Text: " + t.slice(0, 80));
+  if (modus === "leer" && !t.includes("Note 6")) fehler.push("Probeklausur leer: nicht Note 6");
+  if (modus === "alles" && !t.includes("Note 1")) fehler.push("Probeklausur alles: nicht Note 1");
+  if ((await page.$$(".pk-rm .loesung")).length !== 20) fehler.push("Probeklausur " + modus + ": nicht überall Lösung");
+  return max;
+}
+await page.goto(base + "#/probeklausur"); await page.waitForSelector("#los"); await page.screenshot({ path: "/tmp/shot_probe_start.png", fullPage: true });
+const maxe = []; for (let r = 0; r < 3; r++) for (const m of ["leer", "alles", "einfehler"]) maxe.push(await probe(m));
+await page.screenshot({ path: "/tmp/shot_probe_ergebnis.png" });
+console.log("Probeklausur-Punkte je Durchgang:", maxe.join(", "));
 await browser.close();
 console.log(fehler.length ? "FEHLER:\n" + fehler.join("\n") : "Alle Tests bestanden (" + daten.aufgaben.length + " Aufgaben, " + TR.length * 10 + " Trainer-Runden).");
 process.exit(fehler.length ? 1 : 0);
