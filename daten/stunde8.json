@@ -1,0 +1,616 @@
+{
+ "stunde": 8,
+ "titel": "Datenschutz rund um Energie",
+ "untertitel": "Personenbezogene Daten, Einwilligung, Werbeanrufe, Phishing, Rechte",
+ "kurzErklaert": [
+  "Personenbezogene Daten sind alle Angaben, die zu einer bestimmten Person gehören oder mit denen man herausfinden kann, wer gemeint ist, zum Beispiel Name, Adresse, E-Mail-Adresse oder Zählernummer. Besonders geschützt sind Angaben zu Gesundheit, Religion, politischer Meinung, Gewerkschaft, Herkunft und sexueller Orientierung. Die IBAN gehört nicht dazu, sollte aber trotzdem gut geschützt werden [1][2].",
+  "Ein Unternehmen darf Daten nur mit einem erlaubten Grund nutzen: wegen eines Vertrags, wegen eines Gesetzes oder mit einer Einwilligung. Die Einwilligung muss aktiv erteilt werden; ein vorher gesetztes Häkchen zählt nicht. Man kann sie jederzeit widerrufen. Außerdem gilt Datensparsamkeit. Man hat das Recht auf kostenlose Auskunft (in der Regel innerhalb eines Monats), auf Löschung (Rechnungen müssen aber mehrere Jahre aufbewahrt werden) und auf Widerspruch gegen Werbung [1][2].",
+  "Werbeanrufe sind nur mit vorheriger ausdrücklicher Einwilligung erlaubt. Zählernummer, Stromrechnung und IBAN gibt man nie an Unbekannte am Telefon oder an der Haustür, sonst droht ein untergeschobener Vertrag. Ein Stromvertrag außerhalb der Grundversorgung braucht Textform, und man kann ihn in der Regel 14 Tage lang widerrufen. Phishing erkennt man an Zeitdruck, fremden Links, allgemeiner Anrede und Fragen nach Passwörtern [3][4]."
+ ],
+ "quellen": [
+  "[1] Datenschutz-Grundverordnung (DSGVO)",
+  "[2] Verbraucherzentrale: Datenschutz und Auskunftsrecht (verbraucherzentrale.de)",
+  "[3] Verbraucherzentrale: Untergeschobene Strom- und Gasverträge (verbraucherzentrale.de)",
+  "[4] BSI: Phishing erkennen (bsi.bund.de)"
+ ],
+ "hinweis": "Alle Namen, Firmen und Internetadressen sind erfunden.",
+ "aufgaben": [
+  {
+   "id": "S8-01",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Welche dieser Angaben ist ein personenbezogenes Datum?",
+   "optionen": [
+    {
+     "text": "die Einwohnerzahl von Oldenburg",
+     "richtig": false
+    },
+    {
+     "text": "die E-Mail-Adresse von Aylin",
+     "richtig": true
+    },
+    {
+     "text": "der Strompreis in Deutschland",
+     "richtig": false
+    },
+    {
+     "text": "die Temperatur in Bremen heute",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Personenbezogen sind Angaben, die zu einer bestimmten Person gehören. Die E-Mail-Adresse gehört zu Aylin. Einwohnerzahl, Strompreis und Temperatur gehören zu keiner Person.",
+   "fundstelle": "AB 26, Infotext, Absatz 1"
+  },
+  {
+   "id": "S8-02",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Welche dieser Angaben gehört zu den besonders geschützten Daten?",
+   "optionen": [
+    {
+     "text": "die IBAN des Kontos von Herrn Wagner",
+     "richtig": false
+    },
+    {
+     "text": "die Handynummer von Emma",
+     "richtig": false
+    },
+    {
+     "text": "die Krankheit von Frau Demir",
+     "richtig": true
+    },
+    {
+     "text": "die Adresse von Familie Schulz",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Besonders geschützt sind zum Beispiel Angaben zur Gesundheit, zur Religion, zur politischen Meinung und zur Gewerkschaft. Eine Krankheit ist eine Gesundheitsangabe. Die IBAN gehört nicht dazu, sollte aber trotzdem gut geschützt werden.",
+   "fundstelle": "AB 26, Infotext, Absatz 2"
+  },
+  {
+   "id": "S8-03",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Ein Unternehmen soll nur so viele Daten erheben, wie es für seinen Zweck wirklich braucht. Wie heißt diese Regel?",
+   "optionen": [
+    {
+     "text": "Einwilligung",
+     "richtig": false
+    },
+    {
+     "text": "Recht auf Auskunft",
+     "richtig": false
+    },
+    {
+     "text": "Widerspruch",
+     "richtig": false
+    },
+    {
+     "text": "Datensparsamkeit",
+     "richtig": true
+    }
+   ],
+   "erklaerung": "Das ist die Datensparsamkeit. Eine Einwilligung ist die freiwillige Zustimmung einer Person, Auskunft und Widerspruch sind Rechte der Person.",
+   "fundstelle": "AB 26, Infotext, Absatz 3"
+  },
+  {
+   "id": "S8-04",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Im Online-Formular eines Stromanbieters ist ein Häkchen schon gesetzt: „Ich bin mit Werbeanrufen einverstanden.“ Emma schickt das Formular ab, ohne das Häkchen anzufassen. Was gilt?",
+   "optionen": [
+    {
+     "text": "Die Einwilligung gilt, weil Emma das Formular selbst abgeschickt hat.",
+     "richtig": false
+    },
+    {
+     "text": "Die Einwilligung gilt nicht, weil Emma nicht aktiv zugestimmt hat.",
+     "richtig": true
+    },
+    {
+     "text": "Die Einwilligung gilt, kann aber nur per Brief wieder widerrufen werden.",
+     "richtig": false
+    },
+    {
+     "text": "Die Einwilligung gilt nur für Anrufe, aber nicht für E-Mails.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Eine Einwilligung muss aktiv erteilt werden. Ein Häkchen, das schon vorher gesetzt ist, zählt nicht. Emma hat also nicht wirksam eingewilligt.",
+   "fundstelle": "AB 26, Infotext, Absatz 3"
+  },
+  {
+   "id": "S8-05",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Finn hat nie in Werbeanrufe eingewilligt. Ein Energieanbieter ruft ihn an und bietet ihm einen günstigeren Stromtarif an. Wie ist der Anruf zu beurteilen?",
+   "optionen": [
+    {
+     "text": "erlaubt, weil Finn dadurch Geld sparen könnte",
+     "richtig": false
+    },
+    {
+     "text": "erlaubt, weil Finn jederzeit auflegen kann",
+     "richtig": false
+    },
+    {
+     "text": "nicht erlaubt, weil Finn nie eingewilligt hat",
+     "richtig": true
+    },
+    {
+     "text": "erlaubt, wenn Finn in der Grundversorgung ist",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Werbeanrufe sind bei Verbraucherinnen und Verbrauchern nur erlaubt, wenn sie vorher ausdrücklich eingewilligt haben. Finn hat das nie getan.",
+   "fundstelle": "AB 27, Infotext, Absatz 1"
+  },
+  {
+   "id": "S8-06",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Ein Mann klingelt bei Marek. Er möchte „nur kurz die letzte Stromrechnung fotografieren, um Sparmöglichkeiten zu prüfen“. Warum ist das gefährlich?",
+   "optionen": [
+    {
+     "text": "Mit der Zählernummer kann er einen Anbieterwechsel einleiten.",
+     "richtig": true
+    },
+    {
+     "text": "Mit dem Foto kann er bei Marek den Strom sofort sperren lassen.",
+     "richtig": false
+    },
+    {
+     "text": "Mit dem Foto kann er Mareks Abschlag selbst erhöhen lassen.",
+     "richtig": false
+    },
+    {
+     "text": "Auf jeder Stromrechnung stehen besonders geschützte Daten.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Auf der Rechnung stehen Name, Adresse und Zählernummer. Damit kann eine Firma einen Anbieterwechsel einleiten, den Marek gar nicht will (untergeschobener Vertrag).",
+   "fundstelle": "AB 27, Infotext, Absatz 1 und 2"
+  },
+  {
+   "id": "S8-07",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Herr Özkan sagt am Telefon „Ja“ zu einem neuen Stromvertrag. Es ist kein Grundversorgungsvertrag. Danach bekommt er nichts per E-Mail oder Brief. Was gilt nach dem Infotext?",
+   "optionen": [
+    {
+     "text": "Durch das „Ja“ am Telefon ist der Vertrag wirksam.",
+     "richtig": false
+    },
+    {
+     "text": "Der Vertrag gilt, sobald der neue Anbieter den Strom liefert.",
+     "richtig": false
+    },
+    {
+     "text": "Der Vertrag gilt erst einmal für die ersten zwölf Monate.",
+     "richtig": false
+    },
+    {
+     "text": "Ein „Ja“ am Telefon allein reicht nicht für den Vertrag.",
+     "richtig": true
+    }
+   ],
+   "erklaerung": "Ein Stromvertrag außerhalb der Grundversorgung muss in Textform geschlossen werden, zum Beispiel per E-Mail oder Brief. Ein „Ja“ am Telefon reicht allein nicht aus. Sicherheitshalber kann Herr Özkan trotzdem widerrufen.",
+   "fundstelle": "AB 27, Infotext, Absatz 1"
+  },
+  {
+   "id": "S8-08",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Lara hat an der Haustür einen neuen Stromvertrag abgeschlossen und bereut es. Wie lange kann sie den Vertrag in der Regel widerrufen?",
+   "optionen": [
+    {
+     "text": "7 Tage",
+     "richtig": false
+    },
+    {
+     "text": "14 Tage",
+     "richtig": true
+    },
+    {
+     "text": "1 Monat",
+     "richtig": false
+    },
+    {
+     "text": "3 Monate",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Verträge, die am Telefon, im Internet oder an der Haustür geschlossen wurden, kann man in der Regel innerhalb von 14 Tagen widerrufen, wie beim Online-Kauf.",
+   "fundstelle": "AB 27, Infotext, Absatz 1"
+  },
+  {
+   "id": "S8-09",
+   "stufe": "grundlagen",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Ein Mann klingelt bei Frau Lehmann: „Ich bin der Ableser.“ Sein Besuch wurde nicht angekündigt. Was sollte Frau Lehmann tun?",
+   "optionen": [
+    {
+     "text": "ihn hereinlassen, weil Ableser das immer dürfen",
+     "richtig": false
+    },
+    {
+     "text": "ihm ihre letzte Stromrechnung zum Prüfen geben",
+     "richtig": false
+    },
+    {
+     "text": "ihn warten lassen und beim Versorger nachfragen",
+     "richtig": true
+    },
+    {
+     "text": "ihm die Zählernummer nennen, damit es schneller geht",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Echte Ableser kommen in der Regel nach einer Ankündigung und können einen Ausweis zeigen. Im Zweifel ruft man beim Versorger unter der Nummer von der eigenen Rechnung an und lässt den Besucher draußen warten.",
+   "fundstelle": "AB 27, Infotext, Absatz 2"
+  },
+  {
+   "id": "S8-10",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Warum sind die Daten eines intelligenten Stromzählers (Smart Meter) heikel?",
+   "optionen": [
+    {
+     "text": "Sie zeigen, wann jemand zu Hause ist oder schläft.",
+     "richtig": true
+    },
+    {
+     "text": "Sie enthalten die Bankverbindung des Haushalts.",
+     "richtig": false
+    },
+    {
+     "text": "Sie verraten die Religion der Menschen im Haushalt.",
+     "richtig": false
+    },
+    {
+     "text": "Sie werden unverschlüsselt an jede Firma gesendet.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Ein Smart Meter misst den Verbrauch sehr genau. Daraus kann man ablesen, wann jemand zu Hause ist, schläft oder kocht. Die Daten werden deshalb verschlüsselt übertragen.",
+   "fundstelle": "AB 27, Infotext, Absatz 2"
+  },
+  {
+   "id": "S8-11",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Jonah hat auf einer gefälschten Internetseite das Passwort für sein Onlinebanking eingegeben. Was sollte er jetzt sofort tun?",
+   "optionen": [
+    {
+     "text": "abwarten, ob in den nächsten Tagen Geld fehlt",
+     "richtig": false
+    },
+    {
+     "text": "die Bank anrufen und das Konto sperren lassen",
+     "richtig": true
+    },
+    {
+     "text": "nur das Passwort für sein E-Mail-Konto ändern",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Wer schon Daten eingegeben hat, sollte sofort die Bank anrufen und das Konto sperren lassen (Sperr-Notruf 116 116). Danach Passwörter ändern und Anzeige bei der Polizei erstatten.",
+   "fundstelle": "AB 27, Infotext, Absatz 3"
+  },
+  {
+   "id": "S8-12",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Herr Wagner will wissen, welche Daten sein Stromanbieter über ihn gespeichert hat. Was kostet ihn die Auskunft?",
+   "optionen": [
+    {
+     "text": "nichts, sie ist kostenlos",
+     "richtig": true
+    },
+    {
+     "text": "10 € Bearbeitungsgebühr",
+     "richtig": false
+    },
+    {
+     "text": "25 € Bearbeitungsgebühr",
+     "richtig": false
+    },
+    {
+     "text": "einen Betrag je nach Aufwand",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Mit dem Recht auf Auskunft kann man fragen, welche Daten gespeichert sind. Die Auskunft ist kostenlos.",
+   "fundstelle": "AB 26, Infotext, Absatz 4"
+  },
+  {
+   "id": "S8-13",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Herr Wagner hat beim Stromanbieter Auskunft über seine Daten verlangt. Wie lange darf sich der Anbieter in der Regel Zeit lassen?",
+   "optionen": [
+    {
+     "text": "1 Woche",
+     "richtig": false
+    },
+    {
+     "text": "2 Wochen",
+     "richtig": false
+    },
+    {
+     "text": "1 Monat",
+     "richtig": true
+    },
+    {
+     "text": "3 Monate",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Die Auskunft muss in der Regel innerhalb eines Monats kommen.",
+   "fundstelle": "AB 26, Infotext, Absatz 4"
+  },
+  {
+   "id": "S8-14",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "sc",
+   "punkte": 1,
+   "stamm": "Frau Demir ist zu einem neuen Stromanbieter gewechselt. Sie verlangt vom alten Anbieter, alle ihre Daten zu löschen. Was gilt?",
+   "optionen": [
+    {
+     "text": "Er muss sofort alle Daten löschen, auch die Rechnungen.",
+     "richtig": false
+    },
+    {
+     "text": "Er darf ihre Daten weiter für Werbung an sie nutzen.",
+     "richtig": false
+    },
+    {
+     "text": "Er muss gar nichts löschen, weil sie Kundin gewesen ist.",
+     "richtig": false
+    },
+    {
+     "text": "Er muss die Rechnungen noch mehrere Jahre aufbewahren.",
+     "richtig": true
+    }
+   ],
+   "erklaerung": "Daten, die nicht mehr gebraucht werden, muss der Anbieter löschen. Rechnungen muss er aber wegen gesetzlicher Aufbewahrungspflichten mehrere Jahre lang aufheben.",
+   "fundstelle": "AB 26, Infotext, Absatz 4"
+  },
+  {
+   "id": "S8-15",
+   "stufe": "grundlagen",
+   "afb": "II",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Prüfe, ob die Aussagen richtig oder falsch sind.",
+   "aussagen": [
+    {
+     "text": "Die Nummer des Stromzählers in Emmas Wohnung ist ein personenbezogenes Datum.",
+     "richtig": true
+    },
+    {
+     "text": "Der Stromverbrauch von Familie Schulz im letzten Jahr ist ein personenbezogenes Datum.",
+     "richtig": true
+    },
+    {
+     "text": "Die Einwohnerzahl von Oldenburg ist ein personenbezogenes Datum.",
+     "richtig": false
+    },
+    {
+     "text": "Die IBAN von Herrn Wagner gehört zu den besonders geschützten Daten.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Zählernummer und Verbrauch gehören über die Adresse zu einem bestimmten Haushalt, also zu Personen. Die Einwohnerzahl gehört zu keiner Person. Die IBAN ist personenbezogen, aber nicht besonders geschützt.",
+   "fundstelle": "AB 26, Infotext, Absatz 1 und 2; AB 26, Aufgabe 2"
+  },
+  {
+   "id": "S8-16",
+   "stufe": "grundlagen",
+   "afb": "I",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Gehören diese Angaben zu den besonders geschützten Daten? Prüfe jede Aussage.",
+   "aussagen": [
+    {
+     "text": "„Kemal ist Mitglied in einer Gewerkschaft“ ist besonders geschützt.",
+     "richtig": true
+    },
+    {
+     "text": "„Lara wählt eine bestimmte Partei“ ist besonders geschützt.",
+     "richtig": true
+    },
+    {
+     "text": "„Finn hat am 3. Mai Geburtstag“ ist besonders geschützt.",
+     "richtig": false
+    },
+    {
+     "text": "„Frau Lehmann ist evangelisch“ ist besonders geschützt.",
+     "richtig": true
+    }
+   ],
+   "erklaerung": "Gewerkschaft, politische Meinung und Religion gehören zu den besonders geschützten Daten. Das Geburtsdatum ist personenbezogen, aber nicht besonders geschützt.",
+   "fundstelle": "AB 26, Infotext, Absatz 2"
+  },
+  {
+   "id": "S8-17",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Kemal schließt online einen Stromvertrag ab. Er möchte die Abschläge per Lastschrift bezahlen. Braucht der Anbieter die Angabe für den Vertrag? Prüfe jede Aussage.",
+   "aussagen": [
+    {
+     "text": "Die Zählernummer braucht der Anbieter für den Vertrag.",
+     "richtig": true
+    },
+    {
+     "text": "Kemals Handynummer braucht der Anbieter als Pflichtangabe.",
+     "richtig": false
+    },
+    {
+     "text": "Kemals monatliches Nettoeinkommen braucht der Anbieter.",
+     "richtig": false
+    },
+    {
+     "text": "Kemals IBAN braucht der Anbieter für die Lastschrift.",
+     "richtig": true
+    }
+   ],
+   "erklaerung": "Für Lieferung und Abrechnung braucht der Anbieter Zählernummer und, bei Lastschrift, die IBAN. Die Handynummer ist nicht nötig, Post oder E-Mail reichen. Das Einkommen hat mit der Stromlieferung nichts zu tun (Datensparsamkeit).",
+   "fundstelle": "AB 26, Infotext, Absatz 3; AB 26, Aufgabe 3"
+  },
+  {
+   "id": "S8-18",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Lara bekommt diese SMS: „Stadtwerke: Sie erhalten 64,80 € zurück. Bestätigen Sie innerhalb von 12 Std. Ihre Bankdaten: http://sw-geld-zurueck.info“. Prüfe die Aussagen.",
+   "aussagen": [
+    {
+     "text": "Die kurze Frist von 12 Stunden ist ein Warnzeichen.",
+     "richtig": true
+    },
+    {
+     "text": "Die Internetadresse passt nicht zu den Stadtwerken. Das ist ein Warnzeichen.",
+     "richtig": true
+    },
+    {
+     "text": "Der genaue Betrag von 64,80 € zeigt, dass die SMS echt ist.",
+     "richtig": false
+    },
+    {
+     "text": "Echte Stadtwerke fragen ihre Kunden oft per SMS nach den Bankdaten.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Zeitdruck, eine fremde Internetadresse und die Frage nach Bankdaten sind typische Warnzeichen für Phishing. Ein genauer Betrag ist ein Lockmittel und kein Beweis. Seriöse Firmen fragen nicht per SMS nach solchen Daten.",
+   "fundstelle": "AB 27, Infotext, Absatz 3"
+  },
+  {
+   "id": "S8-19",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Herr Özkan ist Kunde bei einem Stromanbieter. Er bekommt von ihm ständig Werbung und will das nicht mehr. Prüfe die Aussagen.",
+   "aussagen": [
+    {
+     "text": "Er kann der Werbung jederzeit widersprechen.",
+     "richtig": true
+    },
+    {
+     "text": "Eine Einwilligung, die er früher gegeben hat, kann er jederzeit widerrufen.",
+     "richtig": true
+    },
+    {
+     "text": "Hält sich der Anbieter nicht an die Regeln, kann er sich bei der Datenschutzbehörde beschweren.",
+     "richtig": true
+    },
+    {
+     "text": "Nach seinem Widerspruch darf der Anbieter seine Daten weiter für Werbung nutzen.",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Gegen Werbung kann man jederzeit widersprechen. Danach darf das Unternehmen die Daten nicht mehr für Werbung nutzen. Eine Einwilligung kann man jederzeit widerrufen. Beschweren kann man sich bei der Datenschutzbehörde, in Niedersachsen beim Landesbeauftragten für den Datenschutz.",
+   "fundstelle": "AB 26, Infotext, Absatz 3 und 4"
+  },
+  {
+   "id": "S8-20",
+   "stufe": "grundlagen",
+   "afb": "II",
+   "format": "kprim",
+   "punkte": 2,
+   "stamm": "Lea hat nie in Werbeanrufe eingewilligt. Ein Mann ruft an und will ihr einen neuen Stromvertrag verkaufen. Prüfe, ob Leas Ideen richtig sind.",
+   "aussagen": [
+    {
+     "text": "„Ich nenne ihm meine Zählernummer, damit er mir ein Angebot schicken kann.“",
+     "richtig": false
+    },
+    {
+     "text": "„Ich schreibe mir Datum, Uhrzeit, Telefonnummer und Firmennamen auf.“",
+     "richtig": true
+    },
+    {
+     "text": "„Wenn ich aus Versehen Ja sage, kann ich gar nichts mehr machen.“",
+     "richtig": false
+    },
+    {
+     "text": "„Ich nenne ihm meine IBAN, damit ich den günstigen Preis sicher bekomme.“",
+     "richtig": false
+    }
+   ],
+   "erklaerung": "Zählernummer und IBAN gibt man nie an Unbekannte am Telefon. Datum, Uhrzeit, Telefonnummer und Firma notiert man, um den Anruf bei der Bundesnetzagentur zu melden. Ein „Ja“ am Telefon reicht allein nicht für einen Stromvertrag, und widerrufen kann man in der Regel 14 Tage lang.",
+   "fundstelle": "AB 27, Infotext, Absatz 1"
+  },
+  {
+   "id": "S8-21",
+   "stufe": "klausur",
+   "afb": "II",
+   "format": "zuordnen",
+   "punkte": 2,
+   "stamm": "Ein Stromanbieter nutzt Daten seiner Kundin. Welcher Grund erlaubt das? Ordne zu.",
+   "gruppen": [
+    "Vertrag",
+    "Gesetz",
+    "Einwilligung nötig"
+   ],
+   "elemente": [
+    {
+     "text": "die Lieferadresse, um Strom zu liefern",
+     "gruppe": 0
+    },
+    {
+     "text": "die Zählernummer, um abzurechnen",
+     "gruppe": 0
+    },
+    {
+     "text": "die IBAN, um die Abschläge abzubuchen",
+     "gruppe": 0
+    },
+    {
+     "text": "alte Rechnungen nach dem Wechsel aufbewahren",
+     "gruppe": 1
+    },
+    {
+     "text": "die Telefonnummer für Werbeanrufe nutzen",
+     "gruppe": 2
+    },
+    {
+     "text": "die Adresse an Partnerfirmen für Werbung geben",
+     "gruppe": 2
+    }
+   ],
+   "erklaerung": "Für Lieferung, Abrechnung und Abbuchung braucht der Anbieter die Daten wegen des Vertrags. Rechnungen muss er wegen eines Gesetzes aufbewahren. Für Werbung per Telefon und die Weitergabe für Werbung braucht er eine Einwilligung.",
+   "fundstelle": "AB 26, Infotext, Absatz 3 und 4"
+  }
+ ]
+}

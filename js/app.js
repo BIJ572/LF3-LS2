@@ -4,8 +4,8 @@
   "use strict";
   var THEMEN = [
     { stunde: 7, titel: "Energieverträge", text: "Stromkosten, Abschlag, Tarife, Rechte", aktiv: true },
-    { stunde: 8, titel: "Datenschutz rund um Energie", text: "Daten, Einwilligung, Werbeanrufe, Phishing", aktiv: false },
-    { stunde: 9, titel: "Haushaltsrechnung", text: "Einnahmen, Ausgaben, Saldo, Energie sparen", aktiv: false }
+    { stunde: 8, titel: "Datenschutz rund um Energie", text: "Daten, Einwilligung, Werbeanrufe, Phishing", aktiv: true },
+    { stunde: 9, titel: "Haushaltsrechnung", text: "Einnahmen, Ausgaben, Saldo, Energie sparen", aktiv: true }
   ];
   var SPEICHER = "lf3-ls2-fortschritt";
   var cache = {};
@@ -43,7 +43,7 @@
     THEMEN.forEach(function (t) {
       h += '<a class="kachel' + (t.aktiv ? "" : " aus") + '" href="#/stunde/' + t.stunde + '"><b>Stunde ' + t.stunde + ": " + esc(t.titel) + "</b><small>" + esc(t.text) + (t.aktiv ? "" : " · kommt bald") + "</small></a>";
     });
-    h += '<a class="kachel" href="#/trainer/7"><b>Rechentrainer</b><small>Immer neue Zahlen zum Üben</small></a>';
+    h += '<a class="kachel" href="#/trainer/alle"><b>Rechentrainer</b><small>Immer neue Zahlen zum Üben</small></a>';
     h += '<a class="kachel aus" href="#/"><b>Probeklausur</b><small>gemischt aus allen Themen · kommt bald</small></a>';
     h += "</div>";
     h += '<div class="karte" style="margin-top:1rem"><h2 style="margin-top:0">So funktioniert es</h2><p>Bearbeite eine Aufgabe und tippe auf <b>Prüfen</b>. Ist etwas falsch, kannst du es noch einmal versuchen. Danach siehst du den Lösungsweg. Die Punkte zählen wie in der Klausur: Single Choice 1 Punkt, Multiple Choice 2 Punkte (bei 3 von 4 richtigen Kreuzen 1 Punkt), beim Rechnen 1 Punkt pro richtigem Feld. Ein Taschenrechner ist erlaubt.</p></div>';
@@ -69,7 +69,7 @@
       });
       var pz = gesamt ? Math.round(100 * fertig / gesamt) : 0;
       h = h.replace('<details', '<div class="karte"><b>Dein Stand:</b> ' + fertig + " von " + gesamt + ' Aufgaben voll richtig<div class="fortschritt"><span style="width:' + pz + '%"></span></div></div><details');
-      h += '<p><a class="kachel" href="#/trainer/' + n + '"><b>Rechentrainer Stunde ' + n + "</b><small>Rechenaufgaben mit immer neuen Zahlen</small></a></p>";
+      if (window.TRAINER[n]) h += '<p><a class="kachel" href="#/trainer/' + n + '"><b>Rechentrainer Stunde ' + n + "</b><small>Rechenaufgaben mit immer neuen Zahlen</small></a></p>";
       h += '<p class="hinweis">' + esc(d.hinweis) + "</p>";
       zeige(h);
     }).catch(fehler);
@@ -97,16 +97,26 @@
   }
 
   function trainerSeite(n, key) {
+    if (isNaN(n)) {
+      var a = '<a class="zurueck" href="#/">← Startseite</a><div class="banner"><h1>Rechentrainer</h1><p>Jedes Mal neue Zahlen (Modellwerte). Wähle eine Aufgabenart.</p></div>';
+      THEMEN.forEach(function (t) {
+        if (!window.TRAINER[t.stunde]) return;
+        a += "<h2>Stunde " + t.stunde + ": " + esc(t.titel) + '</h2><div class="kacheln">';
+        window.TRAINER[t.stunde].forEach(function (x) { a += '<a class="kachel" href="#/trainer/' + t.stunde + "/" + x.key + '"><b>' + esc(x.name) + "</b></a>"; });
+        a += "</div>";
+      });
+      return zeige(a);
+    }
     var liste = window.TRAINER[n];
     if (!liste) return fehler();
     if (!key) {
-      var h = '<a class="zurueck" href="#/stunde/' + n + '">← Stunde ' + n + '</a><div class="banner"><h1>Rechentrainer Stunde ' + n + "</h1><p>Jedes Mal neue Zahlen (Modellwerte). Übe, bis es sicher sitzt.</p></div><div class=\"kacheln\">";
+      var h = '<a class="zurueck" href="#/trainer/alle">← Rechentrainer</a><div class="banner"><h1>Rechentrainer Stunde ' + n + "</h1><p>Jedes Mal neue Zahlen (Modellwerte). Übe, bis es sicher sitzt.</p></div><div class=\"kacheln\">";
       liste.forEach(function (t) { h += '<a class="kachel" href="#/trainer/' + n + "/" + t.key + '"><b>' + esc(t.name) + "</b></a>"; });
       zeige(h + "</div>");
       return;
     }
     var a = window.TRAINER.neu(key);
-    var kopf = '<a class="zurueck" href="#/trainer/' + n + '">← Rechentrainer</a>';
+    var kopf = '<a class="zurueck" href="#/trainer/' + n + '">← Rechentrainer Stunde ' + n + '</a>';
     renderAufgabe(a, kopf, { neu: true, nach: null });
   }
 
@@ -134,7 +144,7 @@
       });
       h += "</table>";
     } else if (a.format === "rechnen") {
-      h += '<p class="hinweis">Taschenrechner erlaubt. Schreibe Beträge mit Komma, z. B. 81,60.</p>';
+      h += '<p class="hinweis">Taschenrechner erlaubt. Schreibe Beträge mit Komma, z. B. 81,60. Negative Beträge schreibst du mit Minus, z. B. -15,00.</p>';
       a.felder.forEach(function (f, i) {
         h += '<div class="feld" data-i="' + i + '"><label for="f' + i + '">' + esc(f.label) + "</label>";
         if (f.typ === "auswahl") h += '<select id="f' + i + '"><option value="">bitte wählen</option>' + f.optionen.map(function (o, j) { return '<option value="' + j + '">' + esc(o) + "</option>"; }).join("") + "</select><span class=\"einheit\"></span>";
@@ -254,7 +264,7 @@
     var t = location.hash.replace(/^#\/?/, "").split("/");
     if (t[0] === "stunde" && t[1]) return themenseite(+t[1]);
     if (t[0] === "aufgabe" && t[1]) return aufgabeSeite(t[1]);
-    if (t[0] === "trainer" && t[1]) return trainerSeite(+t[1], t[2]);
+    if (t[0] === "trainer") return trainerSeite(+t[1], t[2]);
     startseite();
   }
   window.addEventListener("hashchange", route);
